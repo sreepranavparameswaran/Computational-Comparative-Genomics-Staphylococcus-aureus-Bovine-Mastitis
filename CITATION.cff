@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the associated publication when using the study data, analysis summaries, or repository documentation."
+title: "Genome sequencing and comparative genomic analysis of bovine mastitis-associated Staphylococcus aureus strains from India"
+type: article
+authors:
+  - family-names: Sivakumar
+    given-names: Ramamoorthy
+  - family-names: Pranav
+    given-names: Parameswaran Sree
+  - family-names: Annamanedi
+    given-names: Madhavi
+  - family-names: Chandrapriya
+    given-names: S.
+  - family-names: Isloor
+    given-names: Shrikrishna
+  - family-names: Rajendhran
+    given-names: Jeyaprakash
+  - family-names: Hegde
+    given-names: Nagendra R.
+year: 2023
+doi: 10.1186/s12864-022-09090-7
+url: "https://doi.org/10.1186/s12864-022-09090-7"
+journal: "BMC Genomics"
+volume: "24"
+issue: "1"
+pages: "44"

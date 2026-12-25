@@ -1,0 +1,4 @@
+clonal_complex	total_genomes	human	mastitis_associated	shrimp	water	soil_sediment	other	published_interpretation
+CC1	56	48	1	3	2	2	0	Largest CC; 48 human, 3 shrimp, 2 water, 2 soil-sediment and 1 mastitis-associated isolate
+CC8	44	18	26	0	0	0	0	26 mastitis-associated and 18 human-associated
+CC97	18	0	18	0	0	0	0	All 18 mastitis-associated; 10 from this study and 8 previously reported

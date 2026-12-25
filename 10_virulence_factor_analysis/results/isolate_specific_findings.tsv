@@ -1,0 +1,13 @@
+isolate	gene_or_gene_group	finding	functional_category
+B3	atl	Absent	Adherence
+K113	sspB	Absent	Enzymes
+K181	sspB	Absent	Enzymes
+BP8	hysA	Absent	Enzymes
+K139	coa	Absent	Enzymes
+BP7	coa	Absent	Enzymes
+K170	chp / CHIPS	Present; only isolate reported	Immune evasion
+K113	Leukocidin M	Present; only isolate reported	Toxins
+A3.1	selu	Present; only isolate reported	Toxins
+A3.1	lukF-PV and lukS-PV	Present; only isolate reported	Toxins
+K13	sell	Present; only isolate reported	Toxins
+K139	eta, etb, etc, etd	Present; only isolate reported	Toxins

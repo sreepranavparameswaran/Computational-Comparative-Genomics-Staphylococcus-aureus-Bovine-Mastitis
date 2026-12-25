@@ -1,0 +1,11 @@
+setting	value	source
+Experiment	wgMLST	BioNumerics method report
+Aspect	Core loci	BioNumerics method report
+Data type	character data	BioNumerics method report
+Identification policy	All taxa with zero inter-taxon distance have been identified.	BioNumerics method report
+Network creation method	Minimum Spanning Tree	BioNumerics method report
+Priority rule 1	Maximum number of N-locus variants (N=1)	BioNumerics method report
+Priority rule 1 weight	10000	BioNumerics method report
+Priority rule 2	Maximum number of N-locus variants (N=2)	BioNumerics method report
+Priority rule 2 weight	10	BioNumerics method report
+Warnings	No warnings have been generated.	BioNumerics method report

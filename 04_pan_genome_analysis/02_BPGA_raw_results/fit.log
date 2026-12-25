@@ -1,0 +1,282 @@
+
+
+*******************************************************************************
+Tue May 17 11:16:44 2022
+
+
+FIT:    data read from 'pan_default.txt' using 1:2
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 41
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 2.32706e+012      delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 581962
+
+initial set of free parameter values
+
+a               = 10000
+b               = 1
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 151323
+rel. change during last iteration : -6.12288e-011
+
+degrees of freedom    (FIT_NDF)                        : 39
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 62.2903
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3880.09
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+a               = 2467.61          +/- 29.36        (1.19%)
+b               = 0.0828697        +/- 0.003968     (4.788%)
+
+
+correlation matrix of the fit parameters:
+
+               a      b      
+a               1.000 
+b              -0.965  1.000 
+
+
+*******************************************************************************
+Tue May 17 11:16:44 2022
+
+
+FIT:    data read from 'core_default.txt' using 1:2
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 41
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f1(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 1.62788e+008      delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 537.953
+
+initial set of free parameter values
+
+c               = 10000
+d               = -1
+
+After 14 iterations the fit converged.
+final sum of squares of residuals : 102545
+rel. change during last iteration : -4.89616e-007
+
+degrees of freedom    (FIT_NDF)                        : 39
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 51.2773
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2629.36
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+c               = 2255.53          +/- 17.09        (0.7576%)
+d               = -0.00434156      +/- 0.0003289    (7.576%)
+
+
+correlation matrix of the fit parameters:
+
+               c      d      
+c               1.000 
+d              -0.859  1.000 
+
+
+*******************************************************************************
+Tue May 17 11:17:42 2022
+
+
+FIT:    data read from 'pan_box.txt' using 6:7
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 41
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 2.32712e+012      delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 581962
+
+initial set of free parameter values
+
+a               = 10000
+b               = 1
+
+After 12 iterations the fit converged.
+final sum of squares of residuals : 101310
+rel. change during last iteration : -1.72365e-015
+
+degrees of freedom    (FIT_NDF)                        : 39
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 50.9675
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2597.69
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+a               = 2479.3           +/- 24.09        (0.9718%)
+b               = 0.0809205        +/- 0.003242     (4.007%)
+
+
+correlation matrix of the fit parameters:
+
+               a      b      
+a               1.000 
+b              -0.965  1.000 
+
+
+*******************************************************************************
+Tue May 17 11:17:42 2022
+
+
+FIT:    data read from 'core_box.txt' using 6:7
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 41
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f1(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 1.62749e+008      delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 537.953
+
+initial set of free parameter values
+
+c               = 10000
+d               = -1
+
+After 14 iterations the fit converged.
+final sum of squares of residuals : 114608
+rel. change during last iteration : -2.79732e-007
+
+degrees of freedom    (FIT_NDF)                        : 39
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 54.2096
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2938.68
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+c               = 2259.84          +/- 18.07        (0.7998%)
+d               = -0.00438689      +/- 0.0003474    (7.919%)
+
+
+correlation matrix of the fit parameters:
+
+               c      d      
+c               1.000 
+d              -0.859  1.000 
+
+
+*******************************************************************************
+Tue May 17 11:17:42 2022
+
+
+FIT:    data read from 'pan_genome.txt' using 1:2
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 841
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 4.5561e+013       delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 564860
+
+initial set of free parameter values
+
+a               = 10000
+b               = 1
+
+After 11 iterations the fit converged.
+final sum of squares of residuals : 2.95596e+006
+rel. change during last iteration : -6.4399e-009
+
+degrees of freedom    (FIT_NDF)                        : 839
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 59.3565
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3523.2
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+a               = 2474.98          +/- 6.164        (0.249%)
+b               = 0.0817389        +/- 0.0008369    (1.024%)
+
+
+correlation matrix of the fit parameters:
+
+               a      b      
+a               1.000 
+b              -0.965  1.000 
+
+
+*******************************************************************************
+Tue May 17 11:17:42 2022
+
+
+FIT:    data read from 'core_genome.txt' using 1:2
+        format = x:z
+        x range restricted to [0.950000 : *]
+        #datapoints = 841
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f1(x)
+fitted parameters initialized with current variable values
+
+
+
+ Iteration 0
+ WSSR        : 3.34227e+009      delta(WSSR)/WSSR   : 0
+ delta(WSSR) : 0                 limit for stopping : 1e-005
+ lambda	  : 544.312
+
+initial set of free parameter values
+
+c               = 10000
+d               = -1
+
+After 13 iterations the fit converged.
+final sum of squares of residuals : 2.60304e+006
+rel. change during last iteration : -2.49378e-010
+
+degrees of freedom    (FIT_NDF)                        : 839
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 55.7006
+variance of residuals (reduced chisquare) = WSSR/ndf   : 3102.55
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+
+c               = 2262.9           +/- 4.102        (0.1813%)
+d               = -0.00448822      +/- 8.057e-005   (1.795%)
+
+
+correlation matrix of the fit parameters:
+
+               c      d      
+c               1.000 
+d              -0.859  1.000 

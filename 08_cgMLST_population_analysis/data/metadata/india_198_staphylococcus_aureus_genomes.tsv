@@ -1,0 +1,199 @@
+genome_name	contigs	genome_length_bp	gc_content_percent	number_of_cds	genome_status	sequence_type	clonal_complex	isolation_host	geographical_location	collection_date	sequencing_center	sequencing_platform	assembly_method	genome_quality
+Staphylococcus aureus subsp. aureus 118	78	2761398	32.6	2569	WGS	ST772	CC1	Human	India: Bangalore	2008	National Center for Biological Sciences	Illumina HiSeq1000	Velvet v. 1.2.01	Good
+Staphylococcus aureus subsp. aureus 120	56	2776484	32.6	2592	WGS	ST772	CC1	Human	India	2009	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus subsp. aureus 333	54	2761324	32.7	2580	WGS	ST772	CC1	Human	India	2010	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus subsp. aureus 3989	43	2763653	32.7	2564	WGS	ST772	CC1	Human	India	2007	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus subsp. aureus VH60	44	2769926	32.6	2579	WGS	ST772	CC1	Human	India: Bangalore, Victoria Hospital	2007	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus 3957	43	2808173	32.3	2629	WGS	ST772	CC1	Human	India	2007	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus LVP2	73	2860791	32.2	2706	WGS	ST772	CC1	Human	India	2010	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus VH221	111	2748523	32.7	2566	WGS	ST672	–	Human	India	2007	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus LVP5	29	2757664	32.7	2606	WGS	ST672	–	Human	India	2010	National Center for Biological Sciences	Illumina HiSeq	Velvet v. 1.2.03	Good
+Staphylococcus aureus strain VB12268	159	2875859	32.72	3138	WGS	ST672	–	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus strain VBV9352	120	2826284	32.68	3069	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus strain VB23686	72	2762111	32.7	2751	WGS	ST772	CC1	Human	India	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus strain VB35316	64	2767234	32.68	2755	WGS	ST72	CC8	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB44094	95	2768347	32.72	2798	WGS	ST22	CC22	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB43011	48	2769719	32.67	2739	WGS	–	–	Human	India: Vellore	2016	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain MRSARF-10	83	2684042	32.73	2563	WGS	ST243	CC30	Fish	India: Veraval, Gujarat	29-Dec-2012	ICAR-Veraval Research Centre of CIFT	Illumina HiSeq	SPAdes v. 3.10.0	Good
+Staphylococcus aureus strain MRSARF-7	60	2675851	32.69	2557	WGS	ST243	C30	Fish	India: Veraval, Gujarat	29-Dec-2012	ICAR-Veraval Research Centre of CIFT	Illumina HiSeq	SPAdes v. 3.10.0	Good
+Staphylococcus aureus strain smg07	79	2984231	32.62	3105	WGS	ST239	CC8	Human	India:Delhi	2014-03-10	Gulbarga University	Illumina NextSeq 500	SPAdes v. 3.09	Good
+Staphylococcus aureus strain smg11	179	2750438	32.78	2858	WGS	ST8	CC8	Human	India: Kerala, Plakkad	2014-09-10	Gulbarga University	Illumina NextSeq 500	SPAdes v. 3.09	Good
+Staphylococcus aureus strain K5	1	2718638	32.747795	2773	Complete	ST2454	CC8	Cattle	India:Anand	01-Aug-2014	CENTER FOR INTERDISCIPLINARY STUDIES IN SCIENCE AND TECHNOLOGY	IonTorrent	GS De Novo Assembler v. July 2016	Good
+Staphylococcus aureus strain VB30101	167	2788370	32.610703	2880	WGS	ST772	CC1	Human	India	2014	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB32131	70	2780372	32.699654	2843	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB31794	91	2810505	32.706364	2887	WGS	ST772	CC1	Human	India	2014	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB2304	77	2824170	32.707806	2931	WGS	ST772	CC1	Human	India	2014	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB4126	570	2986742	32.812912	3640	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB1425	72	2762111	32.695248	2805	WGS	ST772	CC1	Human	India	2015	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB28228	90	2778437	32.67078	2854	WGS	ST772	CC1	Human	India	2015	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB28729	273	2952075	32.944454	3244	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB14806	134	2851968	32.703346	2994	WGS	ST772	CC1	Human	India	2014	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB7336	145	2839966	32.672115	3001	WGS	ST772	CC1	Human	India	2018	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB20921	62	2816142	32.708862	2890	WGS	ST772	CC1	Human	India	2018	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB14915	91	2810505	32.706364	2887	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB16446	63	2777479	32.67366	2831	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB10363	83	2786811	32.671574	2864	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB24282	63	2777479	32.67366	2831	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB7752	76	2787609	32.722702	2849	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB14468	148	2854947	32.93476	2985	WGS	ST772	CC1	Human	India	2018	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB14080	111	2793489	32.729	2889	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB1281	294	2874475	32.720165	3164	WGS	ST772	CC1	Human	India	2015	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB8852	273	2952075	32.944454	3244	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB9621	67	2784666	32.664276	2845	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB12492	80	2779832	32.709637	2825	WGS	ST772	CC1	Human	India	2018	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB13872	80	2783224	32.66521	2851	WGS	ST772	CC1	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB8215	72	2775073	32.679535	2833	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB103	71	2774223	32.67225	2829	WGS	ST772	CC1	Human	India	2018	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB25679	112	2767943	32.720905	2899	WGS	ST22	ST22	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB7185	81	2992963	32.68614	3182	WGS	ST368	CC8	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB14511	736	3287881	32.77783	4212	WGS	ST239	CC8	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB9190	374	3058536	32.765152	3573	WGS	ST239	CC8	Human	India	2014	Christian Medical College	IonTorrent	SPAdes v. V.5.0	Good
+Staphylococcus aureus strain VB1919	686	3119503	33.794838	3855	WGS	ST22	ST22	Human	India	2017	Christian Medical College	IonTorrent	SPAdes v. 5.0	Good
+Staphylococcus aureus strain VB679	77	2824170	32.707806	2931	WGS	ST772	CC1	Human	India	2016	Christian Medical College	IonTorrent	SPAdes v. 5.0	Good
+Staphylococcus aureus strain VB31683	124	2772400	32.704334	2833	WGS	ST22	ST22	Human	India	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus strain VB16578	97	2785068	32.66301	2789	WGS	ST772	CC1	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB9882	104	2771270	32.78641	2806	WGS	ST2371	ST22	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5	Good
+Staphylococcus aureus strain VB9939	296	2810144	32.578083	2908	WGS	–	–	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain 2016	74	2722087	32.779922	2718	WGS	ST580	–	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB1490	120	2972175	32.664833	3141	WGS	ST239	CC8	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB44746	176	2833292	32.691265	2937	WGS	ST1290	CC1	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB20017	302	2837085	32.66268	3006	WGS	ST2371	CC22	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain VB46389	167	2788370	32.610703	2816	WGS	ST772	CC1	Human	India: Vellore	2015	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus strain SA643	18	3024527	32.606133	3082	WGS	ST239	CC8	Human	India: Delhi	2014	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain G11	19	2803184	32.7554	2802	WGS	ST22	CC22	Dog	India: Gujarat	2017	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain G14	16	2804428	32.757114	2801	WGS	ST22	CC22	Dog	India: Gujarat	2018	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain MRSA - AMRF 4	2	2917593	32.81688	2938	Complete	ST2066	–	Human	India:Madurai	–	Aravind Medical Research Foundation	Oxford Nanopore MiniION	Canu v. 1.8	Good
+Staphylococcus aureus strain MRSA - AMRF 5	2	2941588	32.881252	2960	Complete	ST772	CC1	Human	India:Madurai	–	Aravind Medical Research Foundation	Oxford Nanopore MiniION	Canu v. 1.8	Good
+Staphylococcus aureus strain MRSA - AMRF 6	2	2892675	32.78571	2913	Complete	ST2066	–	Human	India:Madurai	–	Aravind Medical Research Foundation	Oxford Nanopore MiniION	Canu v. 1.8	Good
+Staphylococcus aureus strain MRSA - AMRF 3	2	2853272	32.82428	2791	Complete	ST772	CC1	Human	India:Madurai	–	Aravind Medical Research Foundation	Oxford Nanopore MiniION	Canu v. 1.8	Good
+Staphylococcus aureus strain K25B strain K25C	1	2750508	32.700817	2719	Complete	ST3881	–	Cattle	India: Karnataka	2016	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain KM24	1	2612544	32.772617	2653	Complete	ST3881	–	Cattle	India: Karnataka	2018	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	Spades v. 3.14.1	Good
+Staphylococcus aureus strain KM200	5	2735791	32.666836	2697	Complete	ST2459	CC97	Cattle	India: Karnataka	2018	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	Spades v. 3.14.1	Good
+Staphylococcus aureus strain KM218	10	2799428	32.60181	2760	Complete	ST1687	CC97	Cattle	India: Karnataka	2018	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	Spades v. 3.14.1	Good
+Staphylococcus aureus strain KM166	8	2801855	32.602722	2775	Complete	ST1687	CC97	Cattle	India: Karnataka	2018	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	Spades v. 3.14.1	Good
+Staphylococcus aureus strain KHS103	1	2750408	32.700817	2719	Complete	ST3881	–	Human	India: Karnataka	2019	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	Spades v. 3.14.1	Good
+Staphylococcus aureus strain LVP-7	32	2849734	32.70441	2784	WGS	ST88	–	Human	India	12-Aug-2010	Indian Institute of Science (IISc)	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain Kn36M_TKDBRS	66	2739072	32.68647	2701	WGS	ST789	CC8	Cattle	India:Haryana	2017-01-17	International Livestock Research Institute	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain Kt20RM_TKDBRS	72	2852604	32.719437	2877	WGS	ST22	CC22	Cattle	India:Haryana	2017-01-31	International Livestock Research Institute	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3095	21	2796281	32.716274	2755	WGS	ST6	CC5	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2795	86	2806065	32.693897	2813	WGS	ST6	CC5	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3106	85	2806543	32.69435	2810	WGS	ST6659	CC22	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3067	36	2785949	32.718544	2761	WGS	ST121	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2936	34	2781547	32.742966	2757	WGS	ST121	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2994	30	2761362	32.666523	2710	WGS	ST72	CC8	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3310	39	2821283	32.69718	2806	WGS	ST789	CC8	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3230	86	2806019	32.69233	2809	WGS	ST6659	CC22	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2424	30	2763513	32.73366	2740	WGS	ST672	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3448	79	2774255	32.716892	2765	WGS	ST22	CC22	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2467	30	2761721	32.73484	2733	WGS	ST672	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2569	30	2763513	32.733627	2744	WGS	ST672	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3504	46	2752367	32.72696	2710	WGS	ST1482	CC30	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2924	39	2780717	32.742706	2757	WGS	ST121	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP3508	28	2707430	32.775547	2643	WGS	ST291	–	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain SP2532	38	2773963	32.65999	2728	WGS	ST6658	CC8	Human	India: Vellore	2020	Christian Medical College, Vellore	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain 208	43	2808013	32.735744	2778	WGS	ST672	–	Fish	India: Assam	2019	Indian Council of Agricultural Research-Central Institute of Fisheries and Technology	Illumina HiSeq	SPAdes v. 1.13.4	Good
+Staphylococcus aureus strain K111	50	2650102	32.573273	2587	WGS	ST672	–	Cattle	India: Hamilapur village, Bidar taluk and district, Karnataka	2011-01-24	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K113	35	2708026	32.724022	2682	WGS	ST2454	CC8	Cattle	India: Hamilapur village, Bidar taluk, Karnataka	2011-01-24	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K139	45	2712956	32.693565	2694	WGS	ST2454	CC8	Cattle	India: Gunnahalli village, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K115	36	2706216	32.715313	2686	WGS	ST2454	CC8	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-01-25	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K133	50	2736240	32.63994	2701	WGS	ST1687	CC97	Cattle	India: Gunnahalli village, Bidar taluk and district, Karnataka	2011-02-02	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K124	48	2700972	32.664055	2679	WGS	ST2453	CC97	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-01-26	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K152	47	2752523	32.715767	2728	WGS	ST672	–	Cattle	India: Mandakanahalli village, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K117.1	31	2709149	32.719353	2686	WGS	ST2454	CC8	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-01-25	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K187	24	2661209	32.666054	2599	WGS	ST2454	CC8	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K181	27	2732921	32.66223	2720	WGS	ST4976	–	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K182	37	2751002	32.70241	2723	WGS	ST672	–	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K170	46	2761668	32.794273	2742	WGS	ST580	–	Cattle	India: Kadwad village, Bidar taluk and district, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain S137	69	2815640	32.721443	2787	WGS	ST772	CC1	Water	India: Kerala	2018-10-30	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S136	74	2815739	32.720078	2791	WGS	ST772	CC1	Sediment	India: Kerala	2018-10-30	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S252	74	2815520	32.717793	2793	WGS	ST772	CC1	Shrimp	India: Kerala	2019-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S248	65	2814731	32.719822	2791	WGS	ST772	CC1	Sediment	India: Kerala	2019-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S249	74	2815468	32.71964	2792	WGS	ST772	CC1	Water	India: Kerala	2019-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S251	71	2814878	32.717403	2791	WGS	ST772	CC1	Shrimp	India: Kerala	2019-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S250	70	2815595	32.721043	2789	WGS	ST772	CC1	Water	India: Kerala	2019-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S169	62	2766229	32.734383	2732	WGS	ST1482	CC30	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S170	54	2754966	32.70781	2693	WGS	ST772	CC1	Human	India: Assam	2019-08-10	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S167	29	2775392	32.742943	2733	WGS	ST672	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S166	61	2786028	32.71475	2741	WGS	ST772	CC1	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S259	66	2802297	32.75413	2797	WGS	ST30	CC30	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S164	65	2755798	32.777912	2714	WGS	ST1482	CC30	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S264	34	2745755	32.68631	2687	WGS	ST12	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S258	31	2774826	32.72908	2732	WGS	ST6	CC5	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S255	44	2806912	32.754963	2787	WGS	ST5	CC5	Human	India: Assam	2015-02-02	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S257	45	2816226	32.771908	2811	WGS	ST672	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S263	26	2749242	32.697777	2665	WGS	ST1	CC1	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S175	44	2748828	32.6995	2693	WGS	ST772	CC1	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S254	45	2816195	32.77177	2809	WGS	ST672	–	Human	India: Assam	2015-02-02	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S173	57	2766896	32.73383	2732	WGS	ST1482	CC30	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S171	26	2773801	32.748024	2732	WGS	ST672	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S172	55	2792427	32.629	2748	WGS	ST1004	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S139	69	2825253	32.75519	2814	WGS	ST1482	CC30	Human	India: Assam	2019-07-08	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S174	64	2826225	32.592205	2796	WGS	ST1004	–	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S142	118	3012939	32.694355	3127	WGS	ST239	CC8	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S141	46	2783710	32.690403	2721	WGS	ST772	CC1	Human	India: Assam	2014-06-30	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S140	52	2774172	32.694405	2714	WGS	ST772	CC1	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S178	60	2793678	32.713005	2762	WGS	ST573	CC1	Cattle	India: Uttar Pradesh	2018-06-24	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S183	81	2794319	32.73753	2786	WGS	ST789	CC8	Cattle	India: West Bengal	2018-06-25	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S260	110	3012276	32.697334	3114	WGS	ST239	CC8	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S265	61	2827941	32.71387	2794	WGS	ST772	CC1	Human	India: Assam	2014-06-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S181	33	2762043	32.69761	2703	WGS	ST672	–	Cattle	India: West Bengal	2018-06-22	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S182	32	2816200	32.776722	2812	WGS	ST672	–	Cattle	India: West Bengal	2018-06-23	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S179	32	2815531	32.76984	2812	WGS	ST672	–	Cattle	India: West Bengal	2018-06-20	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S180	33	2815162	32.767242	2810	WGS	ST672	–	Cattle	India: West Bengal	2018-06-21	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S177	35	2714012	32.70004	2665	WGS	ST2219	CC97	Cattle	India: Uttar Pradesh	2016-04-16	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S143	47	2804606	32.708195	2762	WGS	ST72	CC8	Cattle	India: Uttar Pradesh	2016-04-14	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain S144	50	2804671	32.704906	2773	WGS	ST72	CC8	Cattle	India: Uttar Pradesh	2016-04-15	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina HiSeq	SPAdes v. 3.14.1	Good
+Staphylococcus aureus strain UP13	54	2720711	32.670723	2712	WGS	ST97	CC97	Cattle	India: Uppinangadi Town, Dakshina Kannada District, Karnataka State	2011-10-07	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain UP15	42	2660311	32.654755	2600	WGS	ST5098	–	Cattle	India: Uppinangadi Town, Dakshina Kannada District, Karnataka State	2011-10-07	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K109	51	2588690	32.788357	2527	WGS	ST4968	CC8	Cattle	India: Hamilapur Village, Bidar Taluk and District, Karnataka	2011-01-24	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K186	51	2588690	32.788357	2527	WGS	ST4968	CC8	Cattle	India: Bidar Town, Bidar Taluk and District, Karnataka	2011-02-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain A3.1	39	2732334	32.73348	2692	WGS	ST243	C30	Cattle	India: Barapani, Meghalaya	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain B5	35	2744933	32.73701	2727	WGS	ST2454	CC8	Cattle	India: Barapani, Meghalaya	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain B7	91	2701845	32.754063	2707	WGS	ST2454	CC8	Cattle	India: Barapani, Meghalaya	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP5	51	2730338	32.6364	2710	WGS	ST4967	CC97	Cattle	India: Dharwad, Karnataka	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP2	63	2789900	32.73017	2788	WGS	ST5	CC5	Cattle	India: Dharwad, Karnataka	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP8	53	2735108	32.641235	2718	WGS	ST2459	CC97	Cattle	India: Dharwad, Karnataka	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP7	43	2791118	32.723877	2785	WGS	ST5	CC5	Cattle	India: Dharwad, Karnataka	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP20	37	2689948	32.640186	2645	WGS	ST2454	CC8	Cattle	India: Suburban Bengaluru, Bengaluru Urban district, Karnataka State	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP9	47	2727900	32.624695	2712	WGS	ST2454	CC8	Cattle	India: Dharwad, Karnataka	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain BP15	32	2726896	32.716137	2695	WGS	ST2454	CC8	Cattle	India: Suburban Bengaluru, Bengaluru Urban district, Karnataka State	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain H13	35	2691062	32.636593	2646	WGS	ST2454	CC8	Cattle	India: Hyderabad city, Telangana	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain H5	56	2741306	32.737244	2737	WGS	ST2454	CC8	Cattle	India: Hyderabad city, Telangana	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain IV5	36	2743501	32.742687	2721	WGS	ST2454	CC8	Cattle	India: Izzatnagar town, Bareilly district, Uttar Pradesh	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K1	62	2678282	32.693382	2649	WGS	ST2459	CC97	Cattle	India: Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State	2009-09-17	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K3.1	59	2667869	32.67312	2665	WGS	ST2454	CC8	Cattle	India: Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State	2009-09-17	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K4.2	47	2729986	32.724785	2720	WGS	ST2454	CC8	Cattle	India: Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State	2009-09-17	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K4.1	45	2681455	32.697247	2635	WGS	ST2459	CC97	Cattle	India: Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State	2009-09-17	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K159	61	2705109	32.680347	2681	WGS	ST2459	CC97	Cattle	India: Jajanmugali village, Basavakalyana taluk, Bidar district, Karnataka	2011-02-02	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain B3	87	2701093	32.7694	2714	WGS	ST2454	CC8	Cattle	India: Barapani, Meghalaya	2013-01-04	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K39	40	2654333	32.661312	2586	WGS	ST5360	CC1	Cattle	India: Bengaluru, Karnataka	2009-10-06	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K10	132	2710702	32.709053	2733	WGS	ST2454	CC8	Cattle	India: Bidar town, Bidar taluk and district, Karnataka	2009-11-05	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K13	65	2758596	32.68891	2751	WGS	ST6	CC5	Cattle	India: Chikkanayakanahalli village and taluk, Tumkur district, Karnataka	2009-11-05	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K77	50	2688864	32.69031	2650	WGS	ST2459	CC97	Cattle	India: Thimmanaya kanahalli village, Anekal taluk, Bengaluru Rural district, Karnataka	2010-10-20	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K41	33	2717042	32.71304	2683	WGS	ST2454	CC8	Cattle	India: Hessaraghatta suburban village, Bengaluru North taluk, Karnataka	2009-12-15	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain K68	51	2588690	32.788357	2527	WGS	ST4968	CC8	Cattle	India: Ballur village, Anekal taluk, Bengaluru Rural district, Karnataka	2010-10-20	Madurai Kamaraj University	Illumina	SPAdes v. 3.11.1	Good
+Staphylococcus aureus strain 174	7	2796432	32.620148	2660	WGS	ST1687	CC97	Cattle	India: Karnataka	2017-05-25	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina	Others v. 3.0	Good
+Staphylococcus aureus strain 183	6	2785076	32.630386	2631	WGS	ST1687	CC97	Cattle	India:Bangalore	2017-12-12	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina	Others v. 3.0	Good
+Staphylococcus aureus strain 187	6	2784339	32.628967	2630	WGS	ST1687	CC97	Cattle	India:Bangalore	2016-07-12	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina	Others v. 3.0	Good
+Staphylococcus aureus strain 364	1	2750208	32.70071	2614	WGS	ST3881	–	Cattle	India:Bangalore	2016-03-09	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina	Others v. 3.0	Good
+Staphylococcus aureus strain 179	4	2776137	32.624046	2633	WGS	ST1687	CC97	Cattle	India:Bangalore	2017-05-26	ICAR-National Institute of Veterinary Epidemiology and Disease Informatics	Illumina	Others v. 3.0	Good
+Staphylococcus aureus strain BMSA 1	87	2838583	32.53	2867	WGS	–	–	Cattle	India: Telangana	01-Jan-2015	National Institute of Animal Biotechnology (NIAB)	Illumina MiSeq	SPADES v. 3.1.1	Good
+Staphylococcus aureus strain M418	139	3006350	32.63	2995	WGS	ST239	CC8	Human	India	2006-01-20	SC			Good
+Staphylococcus aureus strain NMR02	77	3041569	32.61	3135	WGS	ST239	CC8	Human	India	6-Feb-14	Laboratory of Medical Microbiology, University of Antwerpen	Illumina MiSeq	SPAdes v. 3.5	Good
+Staphylococcus aureus strain NMR09	80	2963203	32.69	3044	WGS	ST161	CC8	Human	India	12-Dec-13	Laboratory of Medical Microbiology, University of Antwerpen	Illumina MiSeq	SPAdes v. 3.5	Good
+Staphylococcus aureus strain NMR07	77	3013857	32.68	3122	WGS	ST239	CC8	Human	India	25-Jan-14	Laboratory of Medical Microbiology, University of Antwerpen	Illumina MiSeq	SPAdes v. 3.5	Good
+Staphylococcus aureus strain NMR05	79	3034842	32.72	3121	WGS	ST368	CC8	Human	India	2-Mar-14	Laboratory of Medical Microbiology, University of Antwerpen	Illumina MiSeq	SPAdes v. 3.5	Good
+Staphylococcus aureus strain VB26276	95	2821449	32.69	2873	WGS	ST772	CC1	Human	India:Vellore	29-Jul-15	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus strain VBV169	86	2856081	32.76	2916	WGS	ST672	–	Human	India:Vellore	2-Feb-15	Christian Medical College	IonTorrent	SPAdes v. 5.0.0	Good
+Staphylococcus aureus subsp. aureus ST772-MRSA-V strain DAR4145	1	2860508	32.85	2686	Complete	ST772	CC1	Human	India: Mumbai	2009	Menzies School of Health Research	PacBio SMRT	HGAP v. 2.2	Good
+Staphylococcus aureus MUF168	59	2752244	32.8	2848	WGS	ST672	–	Human	India	2012	"""School of Life Sciences, Manipal University"""	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus MUM270	125	2834436	32.7	2981	WGS	ST22	CC22	Human	India	2012	School of Life Sciences, Manipal University	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus MUM475	74	2852107	32.7	2843	WGS	ST1	CC1	Human	India	2012	School of Life Sciences, Manipal University	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus MUF256	58	2783966	32.7	2935	WGS	–	–	Human	India	2012	School of Life Sciences, Manipal University	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus subsp. aureus AMRF1	112	2976587	32.7	3167	WGS	ST22	CC22	Human	India: Madurai	2012	Aravind Medical Research Foundation	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus subsp. aureus AMRF2	60	2909029	32.8	3106	WGS	ST672	–	Human	India: Madurai	2012	Aravind Medical Research Foundation	IonTorrent	MIRA v. 4	Good
+Staphylococcus aureus subsp. aureus strain VB3985	167	2811606	32.96	3002	WGS	ST6	CC5	Human	India	25-Apr-2016	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus subsp. aureus strain VB4283	78	2796422	32.7	2903	WGS	–	–	Human	India	13-Feb-2016	Christian Medical College	IonTorrent	SPAdes v. 5.0.0.0	Good
+Staphylococcus aureus subsp. aureus strain VB9352	1	2866554	32.853592	3001	Complete	ST772	CC1	Human	India	2016	Christian Medical College	Oxford Nanopore MiniION; IonTorrent	CANU v. 1.7; UNICYCLER HYBRID v. 0.4.6	Good
+Staphylococcus aureus subsp. aureus strain VB31683	1	2841049	32.81862	2926	Complete	ST22	CC22	Human	India	2015	Christian Medical College	Oxford Nanopore MiniION; IonTorrent	CANU v. 1.7; UNICYCLER HYBRID v. 0.4.6	Good
+Staphylococcus aureus subsp. anaerobius strain Mq2T	200	2912364	32.84	2904	WGS	ST291	–	Human	India: Chandigarh	08-Jul-2012	Institute of Microbial Technology	Illumina MiSeq	CLC NGS Cell v. 7.0	Good

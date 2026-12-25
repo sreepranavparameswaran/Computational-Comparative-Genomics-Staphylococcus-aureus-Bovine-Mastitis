@@ -1,0 +1,1987 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Stats>
+  <Flowcell flowcell-id="H2LJMAFXY">
+    <Project name="default">
+      <Sample name="Undetermined">
+        <Barcode name="unknown">
+          <Lane number="1">
+            <BarcodeCount>2418786</BarcodeCount>
+            <PerfectBarcodeCount>2418786</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>3007986</BarcodeCount>
+            <PerfectBarcodeCount>3007986</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>2805464</BarcodeCount>
+            <PerfectBarcodeCount>2805464</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>2018326</BarcodeCount>
+            <PerfectBarcodeCount>2018326</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>2418786</BarcodeCount>
+            <PerfectBarcodeCount>2418786</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>3007986</BarcodeCount>
+            <PerfectBarcodeCount>3007986</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>2805464</BarcodeCount>
+            <PerfectBarcodeCount>2805464</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>2018326</BarcodeCount>
+            <PerfectBarcodeCount>2018326</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K36">
+        <Barcode name="TAAGGC+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>192485</BarcodeCount>
+            <PerfectBarcodeCount>192485</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>191597</BarcodeCount>
+            <PerfectBarcodeCount>191597</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>198757</BarcodeCount>
+            <PerfectBarcodeCount>198757</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>202924</BarcodeCount>
+            <PerfectBarcodeCount>202924</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>192485</BarcodeCount>
+            <PerfectBarcodeCount>192485</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>191597</BarcodeCount>
+            <PerfectBarcodeCount>191597</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>198757</BarcodeCount>
+            <PerfectBarcodeCount>198757</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>202924</BarcodeCount>
+            <PerfectBarcodeCount>202924</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K11">
+        <Barcode name="CGTACT+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>119428</BarcodeCount>
+            <PerfectBarcodeCount>119428</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>120242</BarcodeCount>
+            <PerfectBarcodeCount>120242</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>124295</BarcodeCount>
+            <PerfectBarcodeCount>124295</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>127085</BarcodeCount>
+            <PerfectBarcodeCount>127085</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>119428</BarcodeCount>
+            <PerfectBarcodeCount>119428</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>120242</BarcodeCount>
+            <PerfectBarcodeCount>120242</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>124295</BarcodeCount>
+            <PerfectBarcodeCount>124295</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>127085</BarcodeCount>
+            <PerfectBarcodeCount>127085</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K91">
+        <Barcode name="AGGCAG+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>126887</BarcodeCount>
+            <PerfectBarcodeCount>126887</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>126899</BarcodeCount>
+            <PerfectBarcodeCount>126899</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>129343</BarcodeCount>
+            <PerfectBarcodeCount>129343</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134499</BarcodeCount>
+            <PerfectBarcodeCount>134499</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>126887</BarcodeCount>
+            <PerfectBarcodeCount>126887</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>126899</BarcodeCount>
+            <PerfectBarcodeCount>126899</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>129343</BarcodeCount>
+            <PerfectBarcodeCount>129343</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134499</BarcodeCount>
+            <PerfectBarcodeCount>134499</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K61">
+        <Barcode name="TCCTGA+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>141713</BarcodeCount>
+            <PerfectBarcodeCount>141713</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>140130</BarcodeCount>
+            <PerfectBarcodeCount>140130</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>145636</BarcodeCount>
+            <PerfectBarcodeCount>145636</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>149060</BarcodeCount>
+            <PerfectBarcodeCount>149060</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>141713</BarcodeCount>
+            <PerfectBarcodeCount>141713</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>140130</BarcodeCount>
+            <PerfectBarcodeCount>140130</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>145636</BarcodeCount>
+            <PerfectBarcodeCount>145636</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>149060</BarcodeCount>
+            <PerfectBarcodeCount>149060</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K92">
+        <Barcode name="GGACTC+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>126834</BarcodeCount>
+            <PerfectBarcodeCount>126834</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>125945</BarcodeCount>
+            <PerfectBarcodeCount>125945</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>130431</BarcodeCount>
+            <PerfectBarcodeCount>130431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134209</BarcodeCount>
+            <PerfectBarcodeCount>134209</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>126834</BarcodeCount>
+            <PerfectBarcodeCount>126834</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>125945</BarcodeCount>
+            <PerfectBarcodeCount>125945</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>130431</BarcodeCount>
+            <PerfectBarcodeCount>130431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134209</BarcodeCount>
+            <PerfectBarcodeCount>134209</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="A3">
+        <Barcode name="TAGGCA+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>333287</BarcodeCount>
+            <PerfectBarcodeCount>333287</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>326020</BarcodeCount>
+            <PerfectBarcodeCount>326020</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>335243</BarcodeCount>
+            <PerfectBarcodeCount>335243</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>347704</BarcodeCount>
+            <PerfectBarcodeCount>347704</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>333287</BarcodeCount>
+            <PerfectBarcodeCount>333287</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>326020</BarcodeCount>
+            <PerfectBarcodeCount>326020</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>335243</BarcodeCount>
+            <PerfectBarcodeCount>335243</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>347704</BarcodeCount>
+            <PerfectBarcodeCount>347704</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="S13">
+        <Barcode name="CTCTCT+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>127846</BarcodeCount>
+            <PerfectBarcodeCount>127846</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>126686</BarcodeCount>
+            <PerfectBarcodeCount>126686</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>131669</BarcodeCount>
+            <PerfectBarcodeCount>131669</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134055</BarcodeCount>
+            <PerfectBarcodeCount>134055</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>127846</BarcodeCount>
+            <PerfectBarcodeCount>127846</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>126686</BarcodeCount>
+            <PerfectBarcodeCount>126686</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>131669</BarcodeCount>
+            <PerfectBarcodeCount>131669</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>134055</BarcodeCount>
+            <PerfectBarcodeCount>134055</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="SMQ24">
+        <Barcode name="CGAGGC+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>490854</BarcodeCount>
+            <PerfectBarcodeCount>490854</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>486222</BarcodeCount>
+            <PerfectBarcodeCount>486222</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>495459</BarcodeCount>
+            <PerfectBarcodeCount>495459</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>512513</BarcodeCount>
+            <PerfectBarcodeCount>512513</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>490854</BarcodeCount>
+            <PerfectBarcodeCount>490854</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>486222</BarcodeCount>
+            <PerfectBarcodeCount>486222</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>495459</BarcodeCount>
+            <PerfectBarcodeCount>495459</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>512513</BarcodeCount>
+            <PerfectBarcodeCount>512513</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K152">
+        <Barcode name="AAGAGG+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>489427</BarcodeCount>
+            <PerfectBarcodeCount>489427</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>481226</BarcodeCount>
+            <PerfectBarcodeCount>481226</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>492638</BarcodeCount>
+            <PerfectBarcodeCount>492638</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>506474</BarcodeCount>
+            <PerfectBarcodeCount>506474</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>489427</BarcodeCount>
+            <PerfectBarcodeCount>489427</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>481226</BarcodeCount>
+            <PerfectBarcodeCount>481226</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>492638</BarcodeCount>
+            <PerfectBarcodeCount>492638</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>506474</BarcodeCount>
+            <PerfectBarcodeCount>506474</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="UP15">
+        <Barcode name="GTAGAG+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>427104</BarcodeCount>
+            <PerfectBarcodeCount>427104</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>421222</BarcodeCount>
+            <PerfectBarcodeCount>421222</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>431463</BarcodeCount>
+            <PerfectBarcodeCount>431463</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>444166</BarcodeCount>
+            <PerfectBarcodeCount>444166</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>427104</BarcodeCount>
+            <PerfectBarcodeCount>427104</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>421222</BarcodeCount>
+            <PerfectBarcodeCount>421222</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>431463</BarcodeCount>
+            <PerfectBarcodeCount>431463</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>444166</BarcodeCount>
+            <PerfectBarcodeCount>444166</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K133">
+        <Barcode name="GCTCAT+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>470020</BarcodeCount>
+            <PerfectBarcodeCount>470020</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>462458</BarcodeCount>
+            <PerfectBarcodeCount>462458</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>478473</BarcodeCount>
+            <PerfectBarcodeCount>478473</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>488670</BarcodeCount>
+            <PerfectBarcodeCount>488670</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>470020</BarcodeCount>
+            <PerfectBarcodeCount>470020</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>462458</BarcodeCount>
+            <PerfectBarcodeCount>462458</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>478473</BarcodeCount>
+            <PerfectBarcodeCount>478473</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>488670</BarcodeCount>
+            <PerfectBarcodeCount>488670</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BP8">
+        <Barcode name="ATCTCA+ATAGAG">
+          <Lane number="1">
+            <BarcodeCount>464485</BarcodeCount>
+            <PerfectBarcodeCount>464485</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>455839</BarcodeCount>
+            <PerfectBarcodeCount>455839</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>469272</BarcodeCount>
+            <PerfectBarcodeCount>469272</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>485762</BarcodeCount>
+            <PerfectBarcodeCount>485762</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>464485</BarcodeCount>
+            <PerfectBarcodeCount>464485</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>455839</BarcodeCount>
+            <PerfectBarcodeCount>455839</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>469272</BarcodeCount>
+            <PerfectBarcodeCount>469272</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>485762</BarcodeCount>
+            <PerfectBarcodeCount>485762</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="A11">
+        <Barcode name="TAAGGC+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>245595</BarcodeCount>
+            <PerfectBarcodeCount>245595</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>240783</BarcodeCount>
+            <PerfectBarcodeCount>240783</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>247983</BarcodeCount>
+            <PerfectBarcodeCount>247983</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>253396</BarcodeCount>
+            <PerfectBarcodeCount>253396</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>245595</BarcodeCount>
+            <PerfectBarcodeCount>245595</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>240783</BarcodeCount>
+            <PerfectBarcodeCount>240783</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>247983</BarcodeCount>
+            <PerfectBarcodeCount>247983</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>253396</BarcodeCount>
+            <PerfectBarcodeCount>253396</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K1">
+        <Barcode name="CGTACT+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>188010</BarcodeCount>
+            <PerfectBarcodeCount>188010</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>186177</BarcodeCount>
+            <PerfectBarcodeCount>186177</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>191201</BarcodeCount>
+            <PerfectBarcodeCount>191201</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>195655</BarcodeCount>
+            <PerfectBarcodeCount>195655</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>188010</BarcodeCount>
+            <PerfectBarcodeCount>188010</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>186177</BarcodeCount>
+            <PerfectBarcodeCount>186177</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>191201</BarcodeCount>
+            <PerfectBarcodeCount>191201</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>195655</BarcodeCount>
+            <PerfectBarcodeCount>195655</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="M11">
+        <Barcode name="AGGCAG+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>152800</BarcodeCount>
+            <PerfectBarcodeCount>152800</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>151340</BarcodeCount>
+            <PerfectBarcodeCount>151340</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>155876</BarcodeCount>
+            <PerfectBarcodeCount>155876</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>158147</BarcodeCount>
+            <PerfectBarcodeCount>158147</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>152800</BarcodeCount>
+            <PerfectBarcodeCount>152800</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>151340</BarcodeCount>
+            <PerfectBarcodeCount>151340</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>155876</BarcodeCount>
+            <PerfectBarcodeCount>155876</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>158147</BarcodeCount>
+            <PerfectBarcodeCount>158147</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="M4">
+        <Barcode name="TCCTGA+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>122755</BarcodeCount>
+            <PerfectBarcodeCount>122755</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>121431</BarcodeCount>
+            <PerfectBarcodeCount>121431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>124436</BarcodeCount>
+            <PerfectBarcodeCount>124436</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>127498</BarcodeCount>
+            <PerfectBarcodeCount>127498</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>122755</BarcodeCount>
+            <PerfectBarcodeCount>122755</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>121431</BarcodeCount>
+            <PerfectBarcodeCount>121431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>124436</BarcodeCount>
+            <PerfectBarcodeCount>124436</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>127498</BarcodeCount>
+            <PerfectBarcodeCount>127498</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="B13">
+        <Barcode name="GGACTC+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>781192</BarcodeCount>
+            <PerfectBarcodeCount>781192</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>766898</BarcodeCount>
+            <PerfectBarcodeCount>766898</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>785461</BarcodeCount>
+            <PerfectBarcodeCount>785461</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>807546</BarcodeCount>
+            <PerfectBarcodeCount>807546</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>781192</BarcodeCount>
+            <PerfectBarcodeCount>781192</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>766898</BarcodeCount>
+            <PerfectBarcodeCount>766898</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>785461</BarcodeCount>
+            <PerfectBarcodeCount>785461</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>807546</BarcodeCount>
+            <PerfectBarcodeCount>807546</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="G30">
+        <Barcode name="TAGGCA+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>25368</BarcodeCount>
+            <PerfectBarcodeCount>25368</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>25075</BarcodeCount>
+            <PerfectBarcodeCount>25075</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>26064</BarcodeCount>
+            <PerfectBarcodeCount>26064</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>26612</BarcodeCount>
+            <PerfectBarcodeCount>26612</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>25368</BarcodeCount>
+            <PerfectBarcodeCount>25368</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>25075</BarcodeCount>
+            <PerfectBarcodeCount>25075</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>26064</BarcodeCount>
+            <PerfectBarcodeCount>26064</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>26612</BarcodeCount>
+            <PerfectBarcodeCount>26612</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BP9">
+        <Barcode name="CTCTCT+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>258896</BarcodeCount>
+            <PerfectBarcodeCount>258896</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>254153</BarcodeCount>
+            <PerfectBarcodeCount>254153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>262403</BarcodeCount>
+            <PerfectBarcodeCount>262403</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>269032</BarcodeCount>
+            <PerfectBarcodeCount>269032</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>258896</BarcodeCount>
+            <PerfectBarcodeCount>258896</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>254153</BarcodeCount>
+            <PerfectBarcodeCount>254153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>262403</BarcodeCount>
+            <PerfectBarcodeCount>262403</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>269032</BarcodeCount>
+            <PerfectBarcodeCount>269032</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="B32">
+        <Barcode name="CGAGGC+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>190667</BarcodeCount>
+            <PerfectBarcodeCount>190667</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>190055</BarcodeCount>
+            <PerfectBarcodeCount>190055</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>193887</BarcodeCount>
+            <PerfectBarcodeCount>193887</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>198992</BarcodeCount>
+            <PerfectBarcodeCount>198992</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>190667</BarcodeCount>
+            <PerfectBarcodeCount>190667</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>190055</BarcodeCount>
+            <PerfectBarcodeCount>190055</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>193887</BarcodeCount>
+            <PerfectBarcodeCount>193887</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>198992</BarcodeCount>
+            <PerfectBarcodeCount>198992</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K115">
+        <Barcode name="AAGAGG+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>249897</BarcodeCount>
+            <PerfectBarcodeCount>249897</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>244281</BarcodeCount>
+            <PerfectBarcodeCount>244281</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>251813</BarcodeCount>
+            <PerfectBarcodeCount>251813</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>257640</BarcodeCount>
+            <PerfectBarcodeCount>257640</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>249897</BarcodeCount>
+            <PerfectBarcodeCount>249897</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>244281</BarcodeCount>
+            <PerfectBarcodeCount>244281</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>251813</BarcodeCount>
+            <PerfectBarcodeCount>251813</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>257640</BarcodeCount>
+            <PerfectBarcodeCount>257640</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BP15">
+        <Barcode name="GTAGAG+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>381473</BarcodeCount>
+            <PerfectBarcodeCount>381473</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>373218</BarcodeCount>
+            <PerfectBarcodeCount>373218</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>384387</BarcodeCount>
+            <PerfectBarcodeCount>384387</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>392846</BarcodeCount>
+            <PerfectBarcodeCount>392846</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>381473</BarcodeCount>
+            <PerfectBarcodeCount>381473</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>373218</BarcodeCount>
+            <PerfectBarcodeCount>373218</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>384387</BarcodeCount>
+            <PerfectBarcodeCount>384387</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>392846</BarcodeCount>
+            <PerfectBarcodeCount>392846</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="S36">
+        <Barcode name="GCTCAT+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>462550</BarcodeCount>
+            <PerfectBarcodeCount>462550</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>459232</BarcodeCount>
+            <PerfectBarcodeCount>459232</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>473463</BarcodeCount>
+            <PerfectBarcodeCount>473463</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>482947</BarcodeCount>
+            <PerfectBarcodeCount>482947</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>462550</BarcodeCount>
+            <PerfectBarcodeCount>462550</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>459232</BarcodeCount>
+            <PerfectBarcodeCount>459232</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>473463</BarcodeCount>
+            <PerfectBarcodeCount>473463</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>482947</BarcodeCount>
+            <PerfectBarcodeCount>482947</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BP20">
+        <Barcode name="ATCTCA+AGAGGA">
+          <Lane number="1">
+            <BarcodeCount>543323</BarcodeCount>
+            <PerfectBarcodeCount>543323</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>531609</BarcodeCount>
+            <PerfectBarcodeCount>531609</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>548843</BarcodeCount>
+            <PerfectBarcodeCount>548843</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>561977</BarcodeCount>
+            <PerfectBarcodeCount>561977</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>543323</BarcodeCount>
+            <PerfectBarcodeCount>543323</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>531609</BarcodeCount>
+            <PerfectBarcodeCount>531609</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>548843</BarcodeCount>
+            <PerfectBarcodeCount>548843</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>561977</BarcodeCount>
+            <PerfectBarcodeCount>561977</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="M21">
+        <Barcode name="TAAGGC+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>263504</BarcodeCount>
+            <PerfectBarcodeCount>263504</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>260952</BarcodeCount>
+            <PerfectBarcodeCount>260952</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>269770</BarcodeCount>
+            <PerfectBarcodeCount>269770</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>271092</BarcodeCount>
+            <PerfectBarcodeCount>271092</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>263504</BarcodeCount>
+            <PerfectBarcodeCount>263504</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>260952</BarcodeCount>
+            <PerfectBarcodeCount>260952</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>269770</BarcodeCount>
+            <PerfectBarcodeCount>269770</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>271092</BarcodeCount>
+            <PerfectBarcodeCount>271092</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="G82">
+        <Barcode name="CGTACT+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>100652</BarcodeCount>
+            <PerfectBarcodeCount>100652</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>100782</BarcodeCount>
+            <PerfectBarcodeCount>100782</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>103380</BarcodeCount>
+            <PerfectBarcodeCount>103380</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>106237</BarcodeCount>
+            <PerfectBarcodeCount>106237</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>100652</BarcodeCount>
+            <PerfectBarcodeCount>100652</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>100782</BarcodeCount>
+            <PerfectBarcodeCount>100782</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>103380</BarcodeCount>
+            <PerfectBarcodeCount>103380</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>106237</BarcodeCount>
+            <PerfectBarcodeCount>106237</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="SMG46">
+        <Barcode name="AGGCAG+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>73244</BarcodeCount>
+            <PerfectBarcodeCount>73244</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>72502</BarcodeCount>
+            <PerfectBarcodeCount>72502</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>75792</BarcodeCount>
+            <PerfectBarcodeCount>75792</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>76229</BarcodeCount>
+            <PerfectBarcodeCount>76229</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>73244</BarcodeCount>
+            <PerfectBarcodeCount>73244</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>72502</BarcodeCount>
+            <PerfectBarcodeCount>72502</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>75792</BarcodeCount>
+            <PerfectBarcodeCount>75792</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>76229</BarcodeCount>
+            <PerfectBarcodeCount>76229</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BP2">
+        <Barcode name="TCCTGA+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>342898</BarcodeCount>
+            <PerfectBarcodeCount>342898</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>337968</BarcodeCount>
+            <PerfectBarcodeCount>337968</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>345984</BarcodeCount>
+            <PerfectBarcodeCount>345984</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>348925</BarcodeCount>
+            <PerfectBarcodeCount>348925</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>342898</BarcodeCount>
+            <PerfectBarcodeCount>342898</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>337968</BarcodeCount>
+            <PerfectBarcodeCount>337968</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>345984</BarcodeCount>
+            <PerfectBarcodeCount>345984</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>348925</BarcodeCount>
+            <PerfectBarcodeCount>348925</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="UP13">
+        <Barcode name="GGACTC+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>262749</BarcodeCount>
+            <PerfectBarcodeCount>262749</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>260083</BarcodeCount>
+            <PerfectBarcodeCount>260083</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>267591</BarcodeCount>
+            <PerfectBarcodeCount>267591</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>273111</BarcodeCount>
+            <PerfectBarcodeCount>273111</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>262749</BarcodeCount>
+            <PerfectBarcodeCount>262749</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>260083</BarcodeCount>
+            <PerfectBarcodeCount>260083</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>267591</BarcodeCount>
+            <PerfectBarcodeCount>267591</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>273111</BarcodeCount>
+            <PerfectBarcodeCount>273111</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="IV5">
+        <Barcode name="TAGGCA+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>234745</BarcodeCount>
+            <PerfectBarcodeCount>234745</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>232153</BarcodeCount>
+            <PerfectBarcodeCount>232153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>238133</BarcodeCount>
+            <PerfectBarcodeCount>238133</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>246322</BarcodeCount>
+            <PerfectBarcodeCount>246322</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>234745</BarcodeCount>
+            <PerfectBarcodeCount>234745</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>232153</BarcodeCount>
+            <PerfectBarcodeCount>232153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>238133</BarcodeCount>
+            <PerfectBarcodeCount>238133</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>246322</BarcodeCount>
+            <PerfectBarcodeCount>246322</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="H5">
+        <Barcode name="CTCTCT+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>159294</BarcodeCount>
+            <PerfectBarcodeCount>159294</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>157210</BarcodeCount>
+            <PerfectBarcodeCount>157210</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>162224</BarcodeCount>
+            <PerfectBarcodeCount>162224</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>166559</BarcodeCount>
+            <PerfectBarcodeCount>166559</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>159294</BarcodeCount>
+            <PerfectBarcodeCount>159294</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>157210</BarcodeCount>
+            <PerfectBarcodeCount>157210</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>162224</BarcodeCount>
+            <PerfectBarcodeCount>162224</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>166559</BarcodeCount>
+            <PerfectBarcodeCount>166559</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="H13">
+        <Barcode name="CGAGGC+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>289804</BarcodeCount>
+            <PerfectBarcodeCount>289804</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>285901</BarcodeCount>
+            <PerfectBarcodeCount>285901</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>293431</BarcodeCount>
+            <PerfectBarcodeCount>293431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>301702</BarcodeCount>
+            <PerfectBarcodeCount>301702</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>289804</BarcodeCount>
+            <PerfectBarcodeCount>289804</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>285901</BarcodeCount>
+            <PerfectBarcodeCount>285901</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>293431</BarcodeCount>
+            <PerfectBarcodeCount>293431</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>301702</BarcodeCount>
+            <PerfectBarcodeCount>301702</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K181">
+        <Barcode name="AAGAGG+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>303153</BarcodeCount>
+            <PerfectBarcodeCount>303153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>294363</BarcodeCount>
+            <PerfectBarcodeCount>294363</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>306698</BarcodeCount>
+            <PerfectBarcodeCount>306698</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>311890</BarcodeCount>
+            <PerfectBarcodeCount>311890</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>303153</BarcodeCount>
+            <PerfectBarcodeCount>303153</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>294363</BarcodeCount>
+            <PerfectBarcodeCount>294363</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>306698</BarcodeCount>
+            <PerfectBarcodeCount>306698</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>311890</BarcodeCount>
+            <PerfectBarcodeCount>311890</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K77">
+        <Barcode name="GTAGAG+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>442394</BarcodeCount>
+            <PerfectBarcodeCount>442394</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>436728</BarcodeCount>
+            <PerfectBarcodeCount>436728</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>450401</BarcodeCount>
+            <PerfectBarcodeCount>450401</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>455833</BarcodeCount>
+            <PerfectBarcodeCount>455833</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>442394</BarcodeCount>
+            <PerfectBarcodeCount>442394</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>436728</BarcodeCount>
+            <PerfectBarcodeCount>436728</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>450401</BarcodeCount>
+            <PerfectBarcodeCount>450401</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>455833</BarcodeCount>
+            <PerfectBarcodeCount>455833</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K113">
+        <Barcode name="GCTCAT+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>442844</BarcodeCount>
+            <PerfectBarcodeCount>442844</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>434183</BarcodeCount>
+            <PerfectBarcodeCount>434183</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>450760</BarcodeCount>
+            <PerfectBarcodeCount>450760</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>457771</BarcodeCount>
+            <PerfectBarcodeCount>457771</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>442844</BarcodeCount>
+            <PerfectBarcodeCount>442844</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>434183</BarcodeCount>
+            <PerfectBarcodeCount>434183</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>450760</BarcodeCount>
+            <PerfectBarcodeCount>450760</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>457771</BarcodeCount>
+            <PerfectBarcodeCount>457771</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K41">
+        <Barcode name="ATCTCA+CTCCTT">
+          <Lane number="1">
+            <BarcodeCount>692428</BarcodeCount>
+            <PerfectBarcodeCount>692428</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>684598</BarcodeCount>
+            <PerfectBarcodeCount>684598</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>702189</BarcodeCount>
+            <PerfectBarcodeCount>702189</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>716908</BarcodeCount>
+            <PerfectBarcodeCount>716908</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>692428</BarcodeCount>
+            <PerfectBarcodeCount>692428</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>684598</BarcodeCount>
+            <PerfectBarcodeCount>684598</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>702189</BarcodeCount>
+            <PerfectBarcodeCount>702189</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>716908</BarcodeCount>
+            <PerfectBarcodeCount>716908</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K170">
+        <Barcode name="TAAGGC+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>584856</BarcodeCount>
+            <PerfectBarcodeCount>584856</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>575097</BarcodeCount>
+            <PerfectBarcodeCount>575097</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>595090</BarcodeCount>
+            <PerfectBarcodeCount>595090</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>596825</BarcodeCount>
+            <PerfectBarcodeCount>596825</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>584856</BarcodeCount>
+            <PerfectBarcodeCount>584856</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>575097</BarcodeCount>
+            <PerfectBarcodeCount>575097</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>595090</BarcodeCount>
+            <PerfectBarcodeCount>595090</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>596825</BarcodeCount>
+            <PerfectBarcodeCount>596825</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K13">
+        <Barcode name="CGTACT+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>161382</BarcodeCount>
+            <PerfectBarcodeCount>161382</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>158209</BarcodeCount>
+            <PerfectBarcodeCount>158209</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>163285</BarcodeCount>
+            <PerfectBarcodeCount>163285</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>167544</BarcodeCount>
+            <PerfectBarcodeCount>167544</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>161382</BarcodeCount>
+            <PerfectBarcodeCount>161382</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>158209</BarcodeCount>
+            <PerfectBarcodeCount>158209</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>163285</BarcodeCount>
+            <PerfectBarcodeCount>163285</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>167544</BarcodeCount>
+            <PerfectBarcodeCount>167544</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K159">
+        <Barcode name="AGGCAG+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>219650</BarcodeCount>
+            <PerfectBarcodeCount>219650</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>216407</BarcodeCount>
+            <PerfectBarcodeCount>216407</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>220895</BarcodeCount>
+            <PerfectBarcodeCount>220895</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>225548</BarcodeCount>
+            <PerfectBarcodeCount>225548</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>219650</BarcodeCount>
+            <PerfectBarcodeCount>219650</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>216407</BarcodeCount>
+            <PerfectBarcodeCount>216407</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>220895</BarcodeCount>
+            <PerfectBarcodeCount>220895</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>225548</BarcodeCount>
+            <PerfectBarcodeCount>225548</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K117">
+        <Barcode name="TCCTGA+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>199071</BarcodeCount>
+            <PerfectBarcodeCount>199071</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>194816</BarcodeCount>
+            <PerfectBarcodeCount>194816</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>201581</BarcodeCount>
+            <PerfectBarcodeCount>201581</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>204700</BarcodeCount>
+            <PerfectBarcodeCount>204700</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>199071</BarcodeCount>
+            <PerfectBarcodeCount>199071</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>194816</BarcodeCount>
+            <PerfectBarcodeCount>194816</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>201581</BarcodeCount>
+            <PerfectBarcodeCount>201581</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>204700</BarcodeCount>
+            <PerfectBarcodeCount>204700</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K43">
+        <Barcode name="GGACTC+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>1</BarcodeCount>
+            <PerfectBarcodeCount>1</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>1</BarcodeCount>
+            <PerfectBarcodeCount>1</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>2</BarcodeCount>
+            <PerfectBarcodeCount>2</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>2</BarcodeCount>
+            <PerfectBarcodeCount>2</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>1</BarcodeCount>
+            <PerfectBarcodeCount>1</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>1</BarcodeCount>
+            <PerfectBarcodeCount>1</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>2</BarcodeCount>
+            <PerfectBarcodeCount>2</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>2</BarcodeCount>
+            <PerfectBarcodeCount>2</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K4">
+        <Barcode name="TAGGCA+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>420965</BarcodeCount>
+            <PerfectBarcodeCount>420965</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>413104</BarcodeCount>
+            <PerfectBarcodeCount>413104</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>426836</BarcodeCount>
+            <PerfectBarcodeCount>426836</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>435908</BarcodeCount>
+            <PerfectBarcodeCount>435908</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>420965</BarcodeCount>
+            <PerfectBarcodeCount>420965</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>413104</BarcodeCount>
+            <PerfectBarcodeCount>413104</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>426836</BarcodeCount>
+            <PerfectBarcodeCount>426836</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>435908</BarcodeCount>
+            <PerfectBarcodeCount>435908</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K39">
+        <Barcode name="CTCTCT+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>281533</BarcodeCount>
+            <PerfectBarcodeCount>281533</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>277370</BarcodeCount>
+            <PerfectBarcodeCount>277370</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>284289</BarcodeCount>
+            <PerfectBarcodeCount>284289</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>289262</BarcodeCount>
+            <PerfectBarcodeCount>289262</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>281533</BarcodeCount>
+            <PerfectBarcodeCount>281533</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>277370</BarcodeCount>
+            <PerfectBarcodeCount>277370</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>284289</BarcodeCount>
+            <PerfectBarcodeCount>284289</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>289262</BarcodeCount>
+            <PerfectBarcodeCount>289262</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K182">
+        <Barcode name="CGAGGC+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>525189</BarcodeCount>
+            <PerfectBarcodeCount>525189</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>517340</BarcodeCount>
+            <PerfectBarcodeCount>517340</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>532266</BarcodeCount>
+            <PerfectBarcodeCount>532266</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>546421</BarcodeCount>
+            <PerfectBarcodeCount>546421</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>525189</BarcodeCount>
+            <PerfectBarcodeCount>525189</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>517340</BarcodeCount>
+            <PerfectBarcodeCount>517340</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>532266</BarcodeCount>
+            <PerfectBarcodeCount>532266</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>546421</BarcodeCount>
+            <PerfectBarcodeCount>546421</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BUP5">
+        <Barcode name="AAGAGG+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>494472</BarcodeCount>
+            <PerfectBarcodeCount>494472</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>481817</BarcodeCount>
+            <PerfectBarcodeCount>481817</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>498424</BarcodeCount>
+            <PerfectBarcodeCount>498424</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>505689</BarcodeCount>
+            <PerfectBarcodeCount>505689</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>494472</BarcodeCount>
+            <PerfectBarcodeCount>494472</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>481817</BarcodeCount>
+            <PerfectBarcodeCount>481817</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>498424</BarcodeCount>
+            <PerfectBarcodeCount>498424</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>505689</BarcodeCount>
+            <PerfectBarcodeCount>505689</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="K124">
+        <Barcode name="GTAGAG+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>547522</BarcodeCount>
+            <PerfectBarcodeCount>547522</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>538344</BarcodeCount>
+            <PerfectBarcodeCount>538344</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>555025</BarcodeCount>
+            <PerfectBarcodeCount>555025</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>562816</BarcodeCount>
+            <PerfectBarcodeCount>562816</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>547522</BarcodeCount>
+            <PerfectBarcodeCount>547522</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>538344</BarcodeCount>
+            <PerfectBarcodeCount>538344</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>555025</BarcodeCount>
+            <PerfectBarcodeCount>555025</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>562816</BarcodeCount>
+            <PerfectBarcodeCount>562816</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="B5">
+        <Barcode name="GCTCAT+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>363849</BarcodeCount>
+            <PerfectBarcodeCount>363849</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>359198</BarcodeCount>
+            <PerfectBarcodeCount>359198</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>368955</BarcodeCount>
+            <PerfectBarcodeCount>368955</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>378363</BarcodeCount>
+            <PerfectBarcodeCount>378363</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>363849</BarcodeCount>
+            <PerfectBarcodeCount>363849</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>359198</BarcodeCount>
+            <PerfectBarcodeCount>359198</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>368955</BarcodeCount>
+            <PerfectBarcodeCount>368955</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>378363</BarcodeCount>
+            <PerfectBarcodeCount>378363</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="BUP7">
+        <Barcode name="ATCTCA+TATGCA">
+          <Lane number="1">
+            <BarcodeCount>742545</BarcodeCount>
+            <PerfectBarcodeCount>742545</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>730597</BarcodeCount>
+            <PerfectBarcodeCount>730597</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>750991</BarcodeCount>
+            <PerfectBarcodeCount>750991</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>764886</BarcodeCount>
+            <PerfectBarcodeCount>764886</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>742545</BarcodeCount>
+            <PerfectBarcodeCount>742545</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>730597</BarcodeCount>
+            <PerfectBarcodeCount>730597</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>750991</BarcodeCount>
+            <PerfectBarcodeCount>750991</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>764886</BarcodeCount>
+            <PerfectBarcodeCount>764886</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="ML6">
+        <Barcode name="TAAGGC+TACTCC">
+          <Lane number="1">
+            <BarcodeCount>261005</BarcodeCount>
+            <PerfectBarcodeCount>261005</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>263929</BarcodeCount>
+            <PerfectBarcodeCount>263929</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>275708</BarcodeCount>
+            <PerfectBarcodeCount>275708</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>273597</BarcodeCount>
+            <PerfectBarcodeCount>273597</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>261005</BarcodeCount>
+            <PerfectBarcodeCount>261005</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>263929</BarcodeCount>
+            <PerfectBarcodeCount>263929</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>275708</BarcodeCount>
+            <PerfectBarcodeCount>275708</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>273597</BarcodeCount>
+            <PerfectBarcodeCount>273597</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="UN1">
+        <Barcode name="CGTACT+TACTCC">
+          <Lane number="1">
+            <BarcodeCount>241882</BarcodeCount>
+            <PerfectBarcodeCount>241882</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>246102</BarcodeCount>
+            <PerfectBarcodeCount>246102</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>253572</BarcodeCount>
+            <PerfectBarcodeCount>253572</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>261904</BarcodeCount>
+            <PerfectBarcodeCount>261904</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>241882</BarcodeCount>
+            <PerfectBarcodeCount>241882</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>246102</BarcodeCount>
+            <PerfectBarcodeCount>246102</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>253572</BarcodeCount>
+            <PerfectBarcodeCount>253572</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>261904</BarcodeCount>
+            <PerfectBarcodeCount>261904</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+      <Sample name="all">
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>18183313</BarcodeCount>
+            <PerfectBarcodeCount>18183313</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>18546478</BarcodeCount>
+            <PerfectBarcodeCount>18546478</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>18807232</BarcodeCount>
+            <PerfectBarcodeCount>18807232</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>18363779</BarcodeCount>
+            <PerfectBarcodeCount>18363779</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+    </Project>
+    <Project name="all">
+      <Sample name="all">
+        <Barcode name="all">
+          <Lane number="1">
+            <BarcodeCount>18183313</BarcodeCount>
+            <PerfectBarcodeCount>18183313</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="2">
+            <BarcodeCount>18546478</BarcodeCount>
+            <PerfectBarcodeCount>18546478</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="3">
+            <BarcodeCount>18807232</BarcodeCount>
+            <PerfectBarcodeCount>18807232</PerfectBarcodeCount>
+          </Lane>
+          <Lane number="4">
+            <BarcodeCount>18363779</BarcodeCount>
+            <PerfectBarcodeCount>18363779</PerfectBarcodeCount>
+          </Lane>
+        </Barcode>
+      </Sample>
+    </Project>
+  </Flowcell>
+</Stats>

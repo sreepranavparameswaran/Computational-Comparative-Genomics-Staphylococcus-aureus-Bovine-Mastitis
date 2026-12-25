@@ -1,0 +1,42 @@
+	CORE	ACCESSORY	UNIQUE			CORE	ACCESSORY	UNIQUE
+Amino acid metabolism	 11.1473272490222	 11.3989637305699	 0		Cellular Processes	 1.10821382007823	 1.03626943005181	 0
+Biosynthesis of other secondary metabolites	 0.977835723598436	 2.07253886010363	 0		Environmental Information Processing	 10.8865710560626	 15.0259067357513	 0
+Cancers	 0.521512385919166	 2.07253886010363	 0		Genetic Information Processing	 12.0599739243807	 10.880829015544	 50
+Carbohydrate metabolism	 15.5149934810952	 16.0621761658031	 0		Human Diseases	 3.58539765319426	 6.21761658031088	 0
+Cardiovascular diseases	 0	 0	 0		Metabolism	 71.3168187744459	 66.839378238342	 50
+Cell growth and death	 0.651890482398957	 1.03626943005181	 0		Organismal Systems	 1.04302477183833	 0	 0
+Cell motility	 0	 0	 0
+Cellular commiunity	 0	 0	 0
+Circulatory system	 0	 0	 0
+Development	 0	 0	 0
+Digestive system	 0.0651890482398957	 0	 0
+Drug resistance	 1.43415906127771	 3.10880829015544	 0
+Endocrine and metabolic diseases	 0.130378096479791	 0	 0
+Endocrine system	 0.717079530638853	 0	 0
+Energy metabolism	 6.19295958279009	 6.73575129533679	 0
+Environmental adaptation	 0.130378096479791	 0	 0
+Excretory system	 0	 0	 0
+Folding sorting and degradation	 2.41199478487614	 0.518134715025907	 0
+Glycan biosynthesis and metabolism	 1.10821382007823	 1.55440414507772	 0
+Immune diseases	 0.0651890482398957	 0	 0
+Immune system	 0	 0	 0
+Infectious diseases	 1.17340286831812	 1.03626943005181	 0
+Lipid metabolism	 4.30247718383312	 1.55440414507772	 0
+Membrane transport	 7.04041720990874	 11.3989637305699	 0
+Metabolism of cofactors and vitamins	 6.38852672750978	 5.18134715025907	 0
+Metabolism of other amino acids	 2.41199478487614	 0.518134715025907	 0
+Metabolism of terpenoids and polyketides	 1.95567144719687	 1.03626943005181	 0
+Nervous system	 0.130378096479791	 0	 0
+Neurodegenerative diseases	 0.260756192959583	 0	 0
+Nucleotide metabolism	 6.1277705345502	 5.69948186528497	 16.6666666666667
+Overview	 13.102998696219	 12.4352331606218	 0
+Replication and repair	 3.97653194263364	 10.3626943005181	 50
+Sensory system	 0	 0	 0
+Signal transduction	 3.84615384615385	 3.62694300518135	 0
+Signaling molecules and interaction	 0	 0	 0
+Substance dependence	 0	 0	 0
+Transcription	 0.260756192959583	 0	 0
+Translation	 5.41069100391134	 0	 0
+Transport and catabolism	 0.45632333767927	 0	 0
+Xenobiotics biodegradation and metabolism	 2.08604954367666	 2.59067357512953	 33.3333333333333
+

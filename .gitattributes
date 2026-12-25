@@ -1,0 +1,2 @@
+04_pan_genome_analysis/02_BPGA_raw_results/kegg.udb filter=lfs diff=lfs merge=lfs -text
+04_pan_genome_analysis/02_BPGA_raw_results/cog.udb filter=lfs diff=lfs merge=lfs -text

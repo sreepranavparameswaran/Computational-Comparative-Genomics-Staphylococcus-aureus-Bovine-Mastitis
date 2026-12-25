@@ -1,0 +1,6 @@
+category	prevalence_threshold	gene_families	percentage_of_pan_genome
+Core	99-100%	1878	43.1
+Soft core	95-<99%	215	4.9
+Shell	15-<95%	717	16.4
+Cloud	<15%	1550	35.6
+Total	0-100%	4360	100.0

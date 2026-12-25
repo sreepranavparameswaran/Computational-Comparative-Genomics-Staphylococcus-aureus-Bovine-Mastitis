@@ -1,0 +1,6 @@
+functional_category	functional_description	reported_findings	gene_count_information
+Adherence-related genes	Adhesion, attachment, intercellular adhesion and surface-associated binding proteins	Includes ebp, efb, atl, ebh, clfA, clfB, fnbA, fnbB, ica genes, sdr genes, eap/map and spa	Exact category total not stated
+Genes encoding enzymes	Proteases, nuclease, hyaluronate lyase, lipases and other enzymes	15 different virulence-associated enzymes predicted	15 enzymes
+Immune-evasion proteins	Factors involved in interactions with host immune responses	adsA and sbi universal; CHIPS only in K170; scn in seven genomes	Exact category total not stated
+Secretion systems	Type VII secretion system	12 T7SS genes; esaA, esaB, essA, essB and essC present in all 41 genomes	12 T7SS genes
+Toxins	Hemolysins, enterotoxins, exfoliative toxins, leukocidins, set-series exotoxins and TSST	32 different set-series genes reported, in addition to other toxin genes	32 set-series genes; total category count not stated

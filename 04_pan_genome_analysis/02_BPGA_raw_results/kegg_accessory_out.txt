@@ -1,0 +1,190 @@
+K00265	Metabolism_Amino acid metabolism_00250 Alanine, aspartate and glutamate metabolism [PATH:ko00250]_gltB; glutamate synthase (NADPH/NADH) large chain [EC:1.4.1.13 1.4.1.14]#Metabolism_Energy metabolism_00910 Nitrogen metabolism [PATH:ko00910]_gltB; glutamate synthase (NADPH/NADH) large chain [EC:1.4.1.13 1.4.1.14]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_gltB; glutamate synthase (NADPH/NADH) large chain [EC:1.4.1.13 1.4.1.14]
+
+K15655	Metabolism_Metabolism of terpenoids and polyketides_01054 Nonribosomal peptide structures [PATH:ko01054]_srfAB, lchAB; surfactin family lipopeptide synthetase B
+
+K11085	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_msbA; ATP-binding cassette, subfamily B, bacterial MsbA [EC:3.6.3.-]
+
+K01226	Metabolism_Carbohydrate metabolism_00500 Starch and sucrose metabolism [PATH:ko00500]_treC; trehalose-6-phosphate hydrolase [EC:3.2.1.93]
+
+K00260	Metabolism_Amino acid metabolism_00250 Alanine, aspartate and glutamate metabolism [PATH:ko00250]_gudB, rocG; glutamate dehydrogenase [EC:1.4.1.2]#Metabolism_Amino acid metabolism_00330 Arginine and proline metabolism [PATH:ko00330]_gudB, rocG; glutamate dehydrogenase [EC:1.4.1.2]#Metabolism_Energy metabolism_00910 Nitrogen metabolism [PATH:ko00910]_gudB, rocG; glutamate dehydrogenase [EC:1.4.1.2]#Metabolism_Metabolism of other amino acids_00430 Taurine and hypotaurine metabolism [PATH:ko00430]_gudB, rocG; glutamate dehydrogenase [EC:1.4.1.2]
+
+K01845	Metabolism_Metabolism of cofactors and vitamins_00860 Porphyrin and chlorophyll metabolism [PATH:ko00860]_hemL; glutamate-1-semialdehyde 2,1-aminomutase [EC:5.4.3.8]
+
+K01895	Metabolism_Carbohydrate metabolism_00010 Glycolysis / Gluconeogenesis [PATH:ko00010]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]#Metabolism_Carbohydrate metabolism_00620 Pyruvate metabolism [PATH:ko00620]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]#Metabolism_Carbohydrate metabolism_00640 Propanoate metabolism [PATH:ko00640]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]#Metabolism_Energy metabolism_00680 Methane metabolism [PATH:ko00680]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]#Metabolism_Energy metabolism_00720 Carbon fixation pathways in prokaryotes [PATH:ko00720]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_ACSS, acs; acetyl-CoA synthetase [EC:6.2.1.1]
+
+K00027	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_ME2, sfcA, maeA; malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]#Metabolism_Carbohydrate metabolism_00620 Pyruvate metabolism [PATH:ko00620]_ME2, sfcA, maeA; malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_ME2, sfcA, maeA; malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]
+
+K01679	Human Diseases_Cancers_05200 Pathways in cancer [PATH:ko05200]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]#Human Diseases_Cancers_05211 Renal cell carcinoma [PATH:ko05211]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]#Metabolism_Carbohydrate metabolism_00020 Citrate cycle (TCA cycle) [PATH:ko00020]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]#Metabolism_Carbohydrate metabolism_00620 Pyruvate metabolism [PATH:ko00620]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]#Metabolism_Energy metabolism_00720 Carbon fixation pathways in prokaryotes [PATH:ko00720]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_E4.2.1.2B, fumC; fumarate hydratase, class II [EC:4.2.1.2]
+
+K16787	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_ecfA2; energy-coupling factor transport system ATP-binding protein [EC:3.6.3.-]
+
+K02343	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_DPO3G, dnaX; DNA polymerase III subunit gamma/tau [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_DPO3G, dnaX; DNA polymerase III subunit gamma/tau [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_DPO3G, dnaX; DNA polymerase III subunit gamma/tau [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00230 Purine metabolism [PATH:ko00230]_DPO3G, dnaX; DNA polymerase III subunit gamma/tau [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_DPO3G, dnaX; DNA polymerase III subunit gamma/tau [EC:2.7.7.7]
+
+K04561	Metabolism_Energy metabolism_00910 Nitrogen metabolism [PATH:ko00910]_norB; nitric oxide reductase subunit B [EC:1.7.2.5]
+
+K02819	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Tre-EIIC, treB; PTS system, trehalose-specific IIC component#Metabolism_Carbohydrate metabolism_00500 Starch and sucrose metabolism [PATH:ko00500]_PTS-Tre-EIIC, treB; PTS system, trehalose-specific IIC component
+
+K00853	Metabolism_Carbohydrate metabolism_00040 Pentose and glucuronate interconversions [PATH:ko00040]_araB; L-ribulokinase [EC:2.7.1.16]
+
+K01961	Metabolism_Carbohydrate metabolism_00620 Pyruvate metabolism [PATH:ko00620]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Carbohydrate metabolism_00640 Propanoate metabolism [PATH:ko00640]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Energy metabolism_00720 Carbon fixation pathways in prokaryotes [PATH:ko00720]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Lipid metabolism_00061 Fatty acid biosynthesis [PATH:ko00061]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Metabolism of terpenoids and polyketides_00253 Tetracycline biosynthesis [PATH:ko00253]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]#Metabolism_Overview_01212 Fatty acid metabolism [PATH:ko01212]_accC; acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]
+
+K00833	Metabolism_Metabolism of cofactors and vitamins_00780 Biotin metabolism [PATH:ko00780]_bioA; adenosylmethionine-8-amino-7-oxononanoate aminotransferase [EC:2.6.1.62]
+
+K00826	Metabolism_Amino acid metabolism_00280 Valine, leucine and isoleucine degradation [PATH:ko00280]_E2.6.1.42, ilvE; branched-chain amino acid aminotransferase [EC:2.6.1.42]#Metabolism_Amino acid metabolism_00290 Valine, leucine and isoleucine biosynthesis [PATH:ko00290]_E2.6.1.42, ilvE; branched-chain amino acid aminotransferase [EC:2.6.1.42]#Metabolism_Metabolism of cofactors and vitamins_00770 Pantothenate and CoA biosynthesis [PATH:ko00770]_E2.6.1.42, ilvE; branched-chain amino acid aminotransferase [EC:2.6.1.42]#Metabolism_Overview_01210 2-Oxocarboxylic acid metabolism [PATH:ko01210]_E2.6.1.42, ilvE; branched-chain amino acid aminotransferase [EC:2.6.1.42]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_E2.6.1.42, ilvE; branched-chain amino acid aminotransferase [EC:2.6.1.42]
+
+K01077	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_E3.1.3.1, phoA, phoB; alkaline phosphatase [EC:3.1.3.1]#Metabolism_Metabolism of cofactors and vitamins_00790 Folate biosynthesis [PATH:ko00790]_E3.1.3.1, phoA, phoB; alkaline phosphatase [EC:3.1.3.1]#Metabolism_Xenobiotics biodegradation and metabolism_00627 Aminobenzoate degradation [PATH:ko00627]_E3.1.3.1, phoA, phoB; alkaline phosphatase [EC:3.1.3.1]
+
+K17218	Metabolism_Energy metabolism_00920 Sulfur metabolism [PATH:ko00920]_sqr; sulfide:quinone oxidoreductase [EC:1.8.5.-]
+
+K13892	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_gsiA; glutathione transport system ATP-binding protein
+
+K01586	Metabolism_Amino acid metabolism_00300 Lysine biosynthesis [PATH:ko00300]_lysA; diaminopimelate decarboxylase [EC:4.1.1.20]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_lysA; diaminopimelate decarboxylase [EC:4.1.1.20]
+
+K01478	Metabolism_Amino acid metabolism_00330 Arginine and proline metabolism [PATH:ko00330]_E3.5.3.6, arcA; arginine deiminase [EC:3.5.3.6]
+
+K00620	Metabolism_Amino acid metabolism_00330 Arginine and proline metabolism [PATH:ko00330]_argJ; glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1]#Metabolism_Overview_01210 2-Oxocarboxylic acid metabolism [PATH:ko01210]_argJ; glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_argJ; glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1]
+
+K01754	Metabolism_Amino acid metabolism_00260 Glycine, serine and threonine metabolism [PATH:ko00260]_E4.3.1.19, ilvA, tdcB; threonine dehydratase [EC:4.3.1.19]#Metabolism_Amino acid metabolism_00290 Valine, leucine and isoleucine biosynthesis [PATH:ko00290]_E4.3.1.19, ilvA, tdcB; threonine dehydratase [EC:4.3.1.19]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_E4.3.1.19, ilvA, tdcB; threonine dehydratase [EC:4.3.1.19]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_E4.3.1.19, ilvA, tdcB; threonine dehydratase [EC:4.3.1.19]
+
+K16329	Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_psuG; pseudouridine-5'-phosphate glycosidase [EC:3.2.-.-]
+
+K02775	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Gat-EIIC, gatC; PTS system, galactitol-specific IIC component#Metabolism_Carbohydrate metabolism_00052 Galactose metabolism [PATH:ko00052]_PTS-Gat-EIIC, gatC; PTS system, galactitol-specific IIC component
+
+K06187	Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_recR; recombination protein RecR
+
+K16916	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_yydJ; putative peptide transport system permease protein
+
+K08969	Metabolism_Amino acid metabolism_00270 Cysteine and methionine metabolism [PATH:ko00270]_mtnE, mtnV; aminotransferase [EC:2.6.1.-]
+
+K03575	Genetic Information Processing_Replication and repair_03410 Base excision repair [PATH:ko03410]_mutY; A/G-specific adenine glycosylase [EC:3.2.2.-]
+
+K01657	Metabolism_Amino acid metabolism_00400 Phenylalanine, tyrosine and tryptophan biosynthesis [PATH:ko00400]_trpE; anthranilate synthase component I [EC:4.1.3.27]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_trpE; anthranilate synthase component I [EC:4.1.3.27]
+
+K16785	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_ecfT; energy-coupling factor transport system permease protein
+
+K02071	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_metN; D-methionine transport system ATP-binding protein
+
+K00882	Metabolism_Carbohydrate metabolism_00051 Fructose and mannose metabolism [PATH:ko00051]_fruK; 1-phosphofructokinase [EC:2.7.1.56]
+
+K17216	Metabolism_Amino acid metabolism_00270 Cysteine and methionine metabolism [PATH:ko00270]_mccA; O-acetylserine dependent cystathionine beta-synthase#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_mccA; O-acetylserine dependent cystathionine beta-synthase
+
+K00009	Metabolism_Carbohydrate metabolism_00051 Fructose and mannose metabolism [PATH:ko00051]_mtlD; mannitol-1-phosphate 5-dehydrogenase [EC:1.1.1.17]
+
+K03800	Metabolism_Metabolism of cofactors and vitamins_00785 Lipoic acid metabolism [PATH:ko00785]_lplA; lipoate-protein ligase A [EC:2.7.7.63]
+
+K00868	Metabolism_Metabolism of cofactors and vitamins_00750 Vitamin B6 metabolism [PATH:ko00750]_pdxK, pdxY; pyridoxine kinase [EC:2.7.1.35]
+
+K00459	Metabolism_Energy metabolism_00910 Nitrogen metabolism [PATH:ko00910]_ncd2, npd; nitronate monooxygenase [EC:1.13.12.16]
+
+K00558	Human Diseases_Cancers_05206 MicroRNAs in cancer [PATH:ko05206]_DNMT1, dcm; DNA (cytosine-5)-methyltransferase 1 [EC:2.1.1.37]#Metabolism_Amino acid metabolism_00270 Cysteine and methionine metabolism [PATH:ko00270]_DNMT1, dcm; DNA (cytosine-5)-methyltransferase 1 [EC:2.1.1.37]
+
+K16917	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_yydI; putative peptide transport system ATP-binding protein
+
+K00015	Metabolism_Carbohydrate metabolism_00630 Glyoxylate and dicarboxylate metabolism [PATH:ko00630]_gyaR; glyoxylate reductase [EC:1.1.1.26]
+
+K07706	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_agrC; two-component system, AgrA family, sensor histidine kinase AgrC [EC:2.7.13.-]
+
+K06223	Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_dam; DNA adenine methylase [EC:2.1.1.72]
+
+K01788	Metabolism_Carbohydrate metabolism_00520 Amino sugar and nucleotide sugar metabolism [PATH:ko00520]_nanE; N-acylglucosamine-6-phosphate 2-epimerase [EC:5.1.3.9]
+
+K03470	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_rnhB; ribonuclease HII [EC:3.1.26.4]
+
+K02072	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_metI; D-methionine transport system permease protein
+
+K01442	Metabolism_Lipid metabolism_00120 Primary bile acid biosynthesis [PATH:ko00120]_E3.5.1.24; choloylglycine hydrolase [EC:3.5.1.24]#Metabolism_Lipid metabolism_00121 Secondary bile acid biosynthesis [PATH:ko00121]_E3.5.1.24; choloylglycine hydrolase [EC:3.5.1.24]
+
+K02073	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_metQ; D-methionine transport system substrate-binding protein
+
+K02016	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_ABC.FEV.S; iron complex transport system substrate-binding protein
+
+K02016	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_ABC.FEV.S; iron complex transport system substrate-binding protein
+
+K01639	Metabolism_Carbohydrate metabolism_00520 Amino sugar and nucleotide sugar metabolism [PATH:ko00520]_E4.1.3.3, nanA, NPL; N-acetylneuraminate lyase [EC:4.1.3.3]
+
+K00426	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_cydB; cytochrome d ubiquinol oxidase subunit II [EC:1.10.3.-]#Metabolism_Energy metabolism_00190 Oxidative phosphorylation [PATH:ko00190]_cydB; cytochrome d ubiquinol oxidase subunit II [EC:1.10.3.-]
+
+K17836	Human Diseases_Drug resistance_01501 beta-Lactam resistance [PATH:ko01501]_penP; beta-lactamase class A [EC:3.5.2.6]#Metabolism_Biosynthesis of other secondary metabolites_00311 Penicillin and cephalosporin biosynthesis [PATH:ko00311]_penP; beta-lactamase class A [EC:3.5.2.6]
+
+K11706	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_mtsC; iron/zinc/copper transport system ATP-binding protein
+
+K01649	Metabolism_Amino acid metabolism_00290 Valine, leucine and isoleucine biosynthesis [PATH:ko00290]_leuA; 2-isopropylmalate synthase [EC:2.3.3.13]#Metabolism_Carbohydrate metabolism_00620 Pyruvate metabolism [PATH:ko00620]_leuA; 2-isopropylmalate synthase [EC:2.3.3.13]#Metabolism_Overview_01210 2-Oxocarboxylic acid metabolism [PATH:ko01210]_leuA; 2-isopropylmalate synthase [EC:2.3.3.13]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_leuA; 2-isopropylmalate synthase [EC:2.3.3.13]
+
+K00287	Metabolism_Metabolism of cofactors and vitamins_00670 One carbon pool by folate [PATH:ko00670]_folA; dihydrofolate reductase [EC:1.5.1.3]#Metabolism_Metabolism of cofactors and vitamins_00790 Folate biosynthesis [PATH:ko00790]_folA; dihydrofolate reductase [EC:1.5.1.3]
+
+K17836	Human Diseases_Drug resistance_01501 beta-Lactam resistance [PATH:ko01501]_penP; beta-lactamase class A [EC:3.5.2.6]#Metabolism_Biosynthesis of other secondary metabolites_00311 Penicillin and cephalosporin biosynthesis [PATH:ko00311]_penP; beta-lactamase class A [EC:3.5.2.6]
+
+K03475	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Ula-EIIC, ulaA, sgaT; PTS system, ascorbate-specific IIC component#Metabolism_Carbohydrate metabolism_00053 Ascorbate and aldarate metabolism [PATH:ko00053]_PTS-Ula-EIIC, ulaA, sgaT; PTS system, ascorbate-specific IIC component
+
+K01785	Metabolism_Carbohydrate metabolism_00010 Glycolysis / Gluconeogenesis [PATH:ko00010]_galM, GALM; aldose 1-epimerase [EC:5.1.3.3]#Metabolism_Carbohydrate metabolism_00052 Galactose metabolism [PATH:ko00052]_galM, GALM; aldose 1-epimerase [EC:5.1.3.3]
+
+K01693	Metabolism_Amino acid metabolism_00340 Histidine metabolism [PATH:ko00340]_hisB; imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_hisB; imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19]
+
+K07104	Metabolism_Overview_01220 Degradation of aromatic compounds [PATH:ko01220]_catE; catechol 2,3-dioxygenase [EC:1.13.11.2]#Metabolism_Xenobiotics biodegradation and metabolism_00361 Chlorocyclohexane and chlorobenzene degradation [PATH:ko00361]_catE; catechol 2,3-dioxygenase [EC:1.13.11.2]#Metabolism_Xenobiotics biodegradation and metabolism_00362 Benzoate degradation [PATH:ko00362]_catE; catechol 2,3-dioxygenase [EC:1.13.11.2]#Metabolism_Xenobiotics biodegradation and metabolism_00622 Xylene degradation [PATH:ko00622]_catE; catechol 2,3-dioxygenase [EC:1.13.11.2]#Metabolism_Xenobiotics biodegradation and metabolism_00643 Styrene degradation [PATH:ko00643]_catE; catechol 2,3-dioxygenase [EC:1.13.11.2]
+
+K07693	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_desR; two-component system, NarL family, response regulator DesR
+
+K16328	Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_psuK; pseudouridine kinase [EC:2.7.1.83]
+
+K02798	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Mtl-EIIA, mtlA; PTS system, mannitol-specific IIA component [EC:2.7.1.69]#Metabolism_Carbohydrate metabolism_00051 Fructose and mannose metabolism [PATH:ko00051]_PTS-Mtl-EIIA, mtlA; PTS system, mannitol-specific IIA component [EC:2.7.1.69]
+
+K17838	Human Diseases_Drug resistance_01501 beta-Lactam resistance [PATH:ko01501]_oxa; beta-lactamase class D [EC:3.5.2.6]
+
+K01929	Human Diseases_Drug resistance_01502 Vancomycin resistance [PATH:ko01502]_murF; UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase [EC:6.3.2.10]#Metabolism_Amino acid metabolism_00300 Lysine biosynthesis [PATH:ko00300]_murF; UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase [EC:6.3.2.10]#Metabolism_Glycan biosynthesis and metabolism_00550 Peptidoglycan biosynthesis [PATH:ko00550]_murF; UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase [EC:6.3.2.10]
+
+K01227	Metabolism_Glycan biosynthesis and metabolism_00511 Other glycan degradation [PATH:ko00511]_E3.2.1.96; mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase [EC:3.2.1.96]
+
+K00765	Metabolism_Amino acid metabolism_00340 Histidine metabolism [PATH:ko00340]_hisG; ATP phosphoribosyltransferase [EC:2.4.2.17]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_hisG; ATP phosphoribosyltransferase [EC:2.4.2.17]
+
+K03076	Environmental Information Processing_Membrane transport_03070 Bacterial secretion system [PATH:ko03070]_secY; preprotein translocase subunit SecY#Genetic Information Processing_Folding, sorting and degradation_03060 Protein export [PATH:ko03060]_secY; preprotein translocase subunit SecY
+
+K05366	Human Diseases_Drug resistance_01501 beta-Lactam resistance [PATH:ko01501]_mrcA; penicillin-binding protein 1A [EC:2.4.1.- 3.4.-.-]#Metabolism_Glycan biosynthesis and metabolism_00550 Peptidoglycan biosynthesis [PATH:ko00550]_mrcA; penicillin-binding protein 1A [EC:2.4.1.- 3.4.-.-]
+
+K07778	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_desK; two-component system, NarL family, sensor histidine kinase DesK [EC:2.7.13.3]
+
+K02342	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00230 Purine metabolism [PATH:ko00230]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]
+
+K03111	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_ssb; single-strand DNA-binding protein#Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_ssb; single-strand DNA-binding protein#Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_ssb; single-strand DNA-binding protein
+
+K02779	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Glc-EIIC, ptsG; PTS system, glucose-specific IIC component#Metabolism_Carbohydrate metabolism_00010 Glycolysis / Gluconeogenesis [PATH:ko00010]_PTS-Glc-EIIC, ptsG; PTS system, glucose-specific IIC component#Metabolism_Carbohydrate metabolism_00520 Amino sugar and nucleotide sugar metabolism [PATH:ko00520]_PTS-Glc-EIIC, ptsG; PTS system, glucose-specific IIC component
+
+K02342	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00230 Purine metabolism [PATH:ko00230]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_DPO3E, dnaQ; DNA polymerase III subunit epsilon [EC:2.7.7.7]
+
+K05847	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_opuA; osmoprotectant transport system ATP-binding protein
+
+K01439	Metabolism_Amino acid metabolism_00300 Lysine biosynthesis [PATH:ko00300]_dapE; succinyl-diaminopimelate desuccinylase [EC:3.5.1.18]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_dapE; succinyl-diaminopimelate desuccinylase [EC:3.5.1.18]
+
+K09693	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_tagH; teichoic acid transport system ATP-binding protein [EC:3.6.3.40]
+
+K00558	Human Diseases_Cancers_05206 MicroRNAs in cancer [PATH:ko05206]_DNMT1, dcm; DNA (cytosine-5)-methyltransferase 1 [EC:2.1.1.37]#Metabolism_Amino acid metabolism_00270 Cysteine and methionine metabolism [PATH:ko00270]_DNMT1, dcm; DNA (cytosine-5)-methyltransferase 1 [EC:2.1.1.37]
+
+K00845	Metabolism_Biosynthesis of other secondary metabolites_00521 Streptomycin biosynthesis [PATH:ko00521]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Biosynthesis of other secondary metabolites_00524 Butirosin and neomycin biosynthesis [PATH:ko00524]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Carbohydrate metabolism_00010 Glycolysis / Gluconeogenesis [PATH:ko00010]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Carbohydrate metabolism_00052 Galactose metabolism [PATH:ko00052]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Carbohydrate metabolism_00500 Starch and sucrose metabolism [PATH:ko00500]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Carbohydrate metabolism_00520 Amino sugar and nucleotide sugar metabolism [PATH:ko00520]_glk; glucokinase [EC:2.7.1.2]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_glk; glucokinase [EC:2.7.1.2]
+
+K02798	Environmental Information Processing_Membrane transport_02060 Phosphotransferase system (PTS) [PATH:ko02060]_PTS-Mtl-EIIA, mtlA; PTS system, mannitol-specific IIA component [EC:2.7.1.69]#Metabolism_Carbohydrate metabolism_00051 Fructose and mannose metabolism [PATH:ko00051]_PTS-Mtl-EIIA, mtlA; PTS system, mannitol-specific IIA component [EC:2.7.1.69]
+
+K02171	Human Diseases_Drug resistance_01501 beta-Lactam resistance [PATH:ko01501]_blaI; BlaI family transcriptional regulator, penicillinase repressor
+
+K13038	Metabolism_Metabolism of cofactors and vitamins_00770 Pantothenate and CoA biosynthesis [PATH:ko00770]_coaBC, dfp; phosphopantothenoylcysteine decarboxylase / phosphopantothenate--cysteine ligase [EC:4.1.1.36 6.3.2.5]
+
+K15634	Metabolism_Amino acid metabolism_00260 Glycine, serine and threonine metabolism [PATH:ko00260]_gpmB; probable phosphoglycerate mutase [EC:5.4.2.12]#Metabolism_Carbohydrate metabolism_00010 Glycolysis / Gluconeogenesis [PATH:ko00010]_gpmB; probable phosphoglycerate mutase [EC:5.4.2.12]#Metabolism_Energy metabolism_00680 Methane metabolism [PATH:ko00680]_gpmB; probable phosphoglycerate mutase [EC:5.4.2.12]#Metabolism_Overview_01200 Carbon metabolism [PATH:ko01200]_gpmB; probable phosphoglycerate mutase [EC:5.4.2.12]#Metabolism_Overview_01230 Biosynthesis of amino acids [PATH:ko01230]_gpmB; probable phosphoglycerate mutase [EC:5.4.2.12]
+
+K01520	Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_dut, DUT; dUTP pyrophosphatase [EC:3.6.1.23]
+
+K06674	Cellular Processes_Cell growth and death_04111 Cell cycle - yeast [PATH:ko04111]_SMC2; structural maintenance of chromosome 2
+
+K02437	Metabolism_Amino acid metabolism_00260 Glycine, serine and threonine metabolism [PATH:ko00260]_gcvH, GCSH; glycine cleavage system H protein#Metabolism_Carbohydrate metabolism_00630 Glyoxylate and dicarboxylate metabolism [PATH:ko00630]_gcvH, GCSH; glycine cleavage system H protein
+
+K09692	Environmental Information Processing_Membrane transport_02010 ABC transporters [PATH:ko02010]_tagG; teichoic acid transport system permease protein
+
+K00373	Environmental Information Processing_Signal transduction_02020 Two-component system [PATH:ko02020]_narJ; nitrate reductase delta subunit#Metabolism_Energy metabolism_00910 Nitrogen metabolism [PATH:ko00910]_narJ; nitrate reductase delta subunit
+
+K00299	Metabolism_Energy metabolism_00920 Sulfur metabolism [PATH:ko00920]_ssuE; FMN reductase [EC:1.5.1.38]#Metabolism_Metabolism of cofactors and vitamins_00740 Riboflavin metabolism [PATH:ko00740]_ssuE; FMN reductase [EC:1.5.1.38]
+
+K02335	Genetic Information Processing_Replication and repair_03030 DNA replication [PATH:ko03030]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03410 Base excision repair [PATH:ko03410]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03420 Nucleotide excision repair [PATH:ko03420]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]#Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00230 Purine metabolism [PATH:ko00230]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]#Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_DPO1, polA; DNA polymerase I [EC:2.7.7.7]
+
+K01338	Cellular Processes_Cell growth and death_04112 Cell cycle - Caulobacter [PATH:ko04112]_lon; ATP-dependent Lon protease [EC:3.4.21.53]
+
+K11294	Human Diseases_Infectious diseases_05130 Pathogenic Escherichia coli infection [PATH:ko05130]_NCL, NSR1; nucleolin
+
+K13730	Human Diseases_Infectious diseases_05100 Bacterial invasion of epithelial cells [PATH:ko05100]_inlA; internalin A
+

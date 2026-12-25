@@ -1,0 +1,42 @@
+Strain	Isolation location 	Isolation Source	Collection date	ST
+A3.1	"Anand city and district, Gujarat State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	243
+B3	"Barapani town, Ri Bhoi district, Meghalaya State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+B5	"Barapani town, Ri Bhoi district, Meghalaya State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+B7	"Barapani town, Ri Bhoi district, Meghalaya State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+BP2	"Dharwad city and district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	5
+BP5	"Dharwad city and district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	4967
+BP7	"Dharwad city and district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	5
+BP8	"Dharwad city and district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	2459
+BP9	"Dharwad city and district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	4967
+BP15	"Suburban Bengaluru, Bengaluru Urban district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	2454
+BP20	"Suburban Bengaluru, Bengaluru Urban district, Karnataka State, India"	"Bubaline, mastitis milk"	1/1/2013	2454
+H5	"Hyderabad city & district, Telangana State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+H13	"Hyderabad city & district, Telangana State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+IV5	"Izzatnagar town, Bareilly district, Uttar Pradesh State, India"	"Cow, mastitis, milk"	Unknown; historical isolate	2454
+K1	"Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	17/09/2009	2459
+K3.1	"Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	17/09/2009	2454
+K4.1	"Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	17/09/2009	2459
+K4.2	"Huskur village, Doddaballapura taluk, Bengaluru Rural district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	17/09/2009	2454
+K10	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	5/11/2009	2454
+K13	"Chikkanayakanahalli village and taluk, Tumkur district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	5/11/2009	6
+K39	"Bengaluru city, Bengaluru Urban district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	6/10/2009	5360
+K41	"Hessaraghatta suburban village, Bengaluru North taluk, Bengaluru Urban district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	15/12/2009	2454
+K68	"Ballur village, Anekal taluk, Bengaluru Rural district, Karnataka State"	"Cow, subclinical mastitis, milk"	20/10/2010	4968
+K77	"Thimmanayakanahalli village, Anekal taluk, Bengaluru Rural district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	20/10/2010	2459
+K109	"Hamilapur village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	24/01/2011	4968
+K111	"Hamilapur village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	24/01/2011	4968
+K113	"Hamilapur village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	24/01/2011	2454
+K115	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	25/01/2011	2454
+K117.1	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	25/01/2011	2454
+K124	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	26/01/2011	2453
+K133	"Gunnahalli village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	2/2/2011	1687
+K139	"Gunnahalli village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	4/2/2011	2454
+K152	"Mandakanahalli village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	4/2/2011	672
+K159	"Jajanmugali village, Basavakalyana taluk, Bidar district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	2/2/2011	2459
+K170	"Kadwad village, Bidar taluk and district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	4/2/2011	580
+K181	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, clinical mastitis, milk"	Unknown	4976
+K182	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, clinical mastitis, milk"	Unknown	672
+K186	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, clinical mastitis, milk"	Unknown	4968
+K187	"Bidar town, Bidar taluk and district, Karnataka State, India"	"Cow, clinical mastitis, milk"	Unknown	2454
+UP13	"Uppinangadi town, Dakshina Kannada district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	1/10/2011	97
+UP15	"Uppinangadi town, Dakshina Kannada district, Karnataka State, India"	"Cow, subclinical mastitis, milk"	1/10/2011	5098

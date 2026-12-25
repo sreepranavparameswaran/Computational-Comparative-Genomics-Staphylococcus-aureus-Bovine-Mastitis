@@ -1,0 +1,42 @@
+
+
+  Input data
+
+    Experiment 'wgMLST'
+
+      Aspect
+
+        Core loci
+
+    Data type
+
+      character data
+
+  Network creation
+
+    Identification policy
+
+      All taxa with zero inter-taxon distance have been identified.
+
+    Network creation method
+
+      Minimum Spanning Tree
+
+      Priority rules
+
+        Priority rule 1
+
+          Maximum number of N-locus variants (N=1)
+
+          Weight: 10000
+
+        Priority rule 2
+
+          Maximum number of N-locus variants (N=2)
+
+          Weight: 10
+
+  Warnings
+
+    No warnings have been generated.
+

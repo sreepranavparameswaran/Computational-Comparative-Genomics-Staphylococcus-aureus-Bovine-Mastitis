@@ -1,0 +1,18 @@
+gene	reported_count_or_distribution	notes
+arlR	41/41	All isolates
+mepR	41/41	All isolates
+norA	41/41	All isolates
+mgrA	41/41	All isolates
+lmrS	40/41	Absent in BP9
+fosB	26/41	21 CC8, two ST5, two ST672 and one ST243
+murA	1/41	CC30 / ST243 isolate
+GlpT	1/41	ST580 isolate
+arlS	25/41	25 genomes
+dfrG	3/41	Two ST5 and one ST6; CC5
+blaZ	15/41	Six CC8 and three CC5 isolates; 15 total
+gyrA	Not stated as exact count	CC5 (two ST5 and one ST6) and ST672
+parC	Not stated as exact count	CC5 (two ST5 and one ST6) and ST672
+mepA	3/4 ST4968	Three of four ST4968 (CC8) isolates
+tet(K)	1/41	K111, ST4968
+TEM-181	1/41	K139, ST2454
+TEM-116	1/41	K170, ST580

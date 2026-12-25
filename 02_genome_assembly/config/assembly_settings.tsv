@@ -1,0 +1,8 @@
+parameter	value
+software	SPAdes v3.11.1
+input_layout	paired-end Illumina reads
+input_read_1	FASTQ / FASTQ.GZ (adapter-free, high-quality reads)
+input_read_2	FASTQ / FASTQ.GZ (adapter-free, high-quality reads)
+assembly_interface	standard SPAdes paired-end mode (-1, -2)
+threads	supplied at run time
+memory_GB	supplied at run time

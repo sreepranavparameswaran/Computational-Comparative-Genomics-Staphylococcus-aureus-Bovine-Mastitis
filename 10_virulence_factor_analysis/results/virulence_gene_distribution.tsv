@@ -1,0 +1,78 @@
+functional_category	gene_or_gene_group	reported_distribution	reported_count	exceptions_or_specific_isolates	notes
+Adherence	ebp	Present in all 41 genomes	41/41		
+Adherence	efb	Present in all 41 genomes	41/41		
+Adherence	icaA	Present in all 41 genomes	41/41		
+Adherence	icaB	Present in all 41 genomes	41/41		
+Adherence	icaD	Present in all 41 genomes	41/41		
+Adherence	atl	Present in all genomes except B3	40/41	Absent: B3	
+Adherence	ebh	Detected in genomes belonging to CC1, CC30, ST672, ST580, ST4976 and ST6			Exact isolate count not stated
+Adherence	clfA	CC30, ST580, ST5, CC1, ST2453, ST4976; 11 CC8 genomes; one ST672 genome			
+Adherence	clfB	CC1, ST5, ST4976; 16 ST2454 (CC8), one ST4968 (CC8), and three CC97 genomes			
+Adherence	fnbA	Present in all except two CC97 genomes		Absent in two CC97 isolates	
+Adherence	fnbB	Absent from four ST4968 (CC8), two ST2454 (CC8), one ST580 and one ST4976 genome	8 absent		
+Adherence	icaC	Present in all except three ST2454 (CC8) genomes	38/41	Absent: three ST2454	
+Adherence	icaR	Present in all except two ST4967 (CC97) genomes	39/41	Absent: two ST4967	
+Adherence	sdrC	Detected in 24–31 genomes	24–31/41	Exact per-gene counts not supplied in prose	
+Adherence	sdrD	Detected in 24–31 genomes	24–31/41	Exact per-gene counts not supplied in prose	
+Adherence	sdrE	Detected in 24–31 genomes	24–31/41	Exact per-gene counts not supplied in prose	
+Adherence	eap/map	Detected in two genomes		Reported as ST240 and ST580	ST240 should be checked against source isolate metadata; ST243 is listed elsewhere for the 41-genome collection.
+Adherence	spa	Not detected in two genomes	39/41	Absent in two genomes	Virulence-gene detection, distinct from spa repeat typing.
+Enzymes	sspC	Present in all 41 genomes	41/41		
+Enzymes	sspA	Present in all 41 genomes	41/41		
+Enzymes	nuc	Present in all 41 genomes	41/41		
+Enzymes	sspB	Present except in K113 and K181	39/41	Absent: K113 (ST2454, CC8); K181 (ST4976, CC97)	
+Enzymes	hysA	Present except in BP8	40/41	Absent: BP8 (ST2459, CC97)	
+Enzymes	geh	Detected in 12 genomes	12/41		
+Enzymes	lip	Detected in 38 genomes	38/41		
+Enzymes	splA	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	splB	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	splC	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	splD	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	splE	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	splF	Absent from genomes belonging to CC8		Absent across CC8	
+Enzymes	coa	Present except in K139 and BP7	39/41	Absent: K139 (CC8); BP7 (CC5)	
+Enzymes	sak	Detected in seven genomes	7/41	CC5, ST580, ST672 and ST97	
+Enzymes	Enzyme category total	15 different virulence-associated enzymes predicted			The complete 15-member list is not given in the supplied prose.
+Immune evasion	adsA	Present in all 41 genomes	41/41		
+Immune evasion	sbi	Present in all 41 genomes	41/41		
+Immune evasion	chp / CHIPS	Detected only in K170	1/41	K170 (ST580)	
+Immune evasion	scn	Detected in seven genomes	7/41	CC5, ST580, ST672 and ST97	
+Secretion systems	esaA	Present in all 41 genomes	41/41		
+Secretion systems	esaB	Present in all 41 genomes	41/41		
+Secretion systems	essA	Present in all 41 genomes	41/41		
+Secretion systems	essB	Present in all 41 genomes	41/41		
+Secretion systems	essC	Present in all 41 genomes	41/41		
+Secretion systems	esxA	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esxB	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esxC	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esxD	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esaD	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esaE	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	esaG	Absent in a subset of genomes; different presence/absence combinations		Exact isolate counts not supplied	
+Secretion systems	Type VII secretion system (T7SS)	12-gene suite present in almost all genomes			Five genes were universally present as listed above.
+Toxins	hld	Present in all 41 genomes	41/41		
+Toxins	hlgA	Present in all 41 genomes	41/41		
+Toxins	hlgB	Present in all 41 genomes	41/41		
+Toxins	hlgC	Present in all 41 genomes	41/41		
+Toxins	hly / hla	Present in all except three CC8 genomes	38/41	Absent in three CC8	
+Toxins	sea	Detected in three CC5 genomes	3/41		
+Toxins	sec	Detected in one ST6 (CC5) genome	1/41		
+Toxins	seg	Reported only among ST2454 (CC8), ST5 (CC5) and ST243 (CC30) isolates			
+Toxins	selk	Reported only among ST2454 (CC8), ST5 (CC5) and ST243 (CC30) isolates			
+Toxins	selm	Reported only among ST2454 (CC8), ST5 (CC5) and ST243 (CC30) isolates			
+Toxins	seln	Reported only among ST2454 (CC8), ST5 (CC5) and ST243 (CC30) isolates			
+Toxins	selo	Reported only among ST2454 (CC8), ST5 (CC5) and ST243 (CC30) isolates			
+Toxins	yent2	Reported only among ST2454 (CC8) genomes			
+Toxins	selq	Reported only among ST2454 (CC8) genomes			
+Toxins	sell	Detected only in K13	1/41	K13 (ST6)	
+Toxins	selu	Detected only in A3.1	1/41	A3.1 (ST243, CC30)	
+Toxins	eta	Detected only in K139	1/41	K139 (ST2454, CC8)	
+Toxins	etb	Detected only in K139	1/41	K139 (ST2454, CC8)	
+Toxins	etc	Detected only in K139	1/41	K139 (ST2454, CC8)	
+Toxins	etd	Detected only in K139	1/41	K139 (ST2454, CC8)	
+Toxins	set1–set40 series	32 different genes detected; individual genes occurred in 2–35 genomes	32 genes	Multiple set genes represented among CC8 and CC97	Individual set-gene names and counts not supplied in prose.
+Toxins	Leukocidin M	Detected only in K113	1/41	K113 (ST2454, CC8)	
+Toxins	Leukotoxin D	Detected in 21 genomes	21/41	All CC97, CC5, CC1, ST580, ST672 and ST4976 isolates, plus one ST2454 and one ST4968 isolate	
+Toxins	lukF-PV	Detected only in A3.1	1/41	A3.1 (ST243, CC30)	
+Toxins	lukS-PV	Detected only in A3.1	1/41	A3.1 (ST243, CC30)	
+Toxins	tsst	Detected in 14 genomes	14/41	11 ST2454; one each ST243, ST580 and ST4679	

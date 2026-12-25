@@ -1,0 +1,5 @@
+parameter	value	note
+model	f(x) = a * x^b	Power-law expansion model reported in the manuscript
+exponent_b	0.0817389	Reported value
+coefficient_a	Not supplied	The coefficient was not present in the supplied results text
+interpretation	Almost closed pan-genome	Interpretation reported in the manuscript

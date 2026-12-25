@@ -1,0 +1,8 @@
+K03655	Genetic Information Processing_Replication and repair_03440 Homologous recombination [PATH:ko03440]_recG; ATP-dependent DNA helicase RecG [EC:3.6.4.12]
+
+K03657	Genetic Information Processing_Replication and repair_03420 Nucleotide excision repair [PATH:ko03420]_uvrD, pcrA; DNA helicase II / ATP-dependent DNA helicase PcrA [EC:3.6.4.12]#Genetic Information Processing_Replication and repair_03430 Mismatch repair [PATH:ko03430]_uvrD, pcrA; DNA helicase II / ATP-dependent DNA helicase PcrA [EC:3.6.4.12]
+
+K14333	Metabolism_Xenobiotics biodegradation and metabolism_00362 Benzoate degradation [PATH:ko00362]_DHBD; 2,3-dihydroxybenzoate decarboxylase [EC:4.1.1.46]#Metabolism_Xenobiotics biodegradation and metabolism_00627 Aminobenzoate degradation [PATH:ko00627]_DHBD; 2,3-dihydroxybenzoate decarboxylase [EC:4.1.1.46]
+
+K16328	Metabolism_Nucleotide metabolism_00240 Pyrimidine metabolism [PATH:ko00240]_psuK; pseudouridine kinase [EC:2.7.1.83]
+

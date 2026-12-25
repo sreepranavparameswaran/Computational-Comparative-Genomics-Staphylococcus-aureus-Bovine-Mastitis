@@ -1,0 +1,9 @@
+	PAN GENOME	CORE GENOME
+Fit law	POWER	EXPONENTIAL
+Equation	f(x)=a.x^b	f1(x)=c.e^(d.x)
+Parameters	a= 2474.98	c= 2262.9
+__________	b= 0.0817389	d= -0.00448822
+Expected Size	3275.00	0.00
+Estimated Size	3352.73	1882.56
+
+The parameter 'b' = 0.0817389 , The pan genome is almost CLOSED.
